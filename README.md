@@ -1,9 +1,9 @@
-# Greek Cases — mnemonics for *Going Deeper with New Testament Greek*, ch. 2–9 and 12
+# Greek Cases — mnemonics for *Going Deeper with New Testament Greek*, ch. 2–10 and 12
 
 A small offline-first PWA for getting the five cases, the **article**, the
-**adjective**, the **verb**, ch. 7's **verbal aspect**, ch. 8's **present, imperfect and future**, ch. 9's **aorist, perfect and pluperfect**, and ch. 12's **little words** — pronouns,
+**adjective**, the **verb**, ch. 7's **verbal aspect**, ch. 8's **present, imperfect and future**, ch. 9's **aorist, perfect and pluperfect**, ch. 10's **participle**, and ch. 12's **little words** — pronouns,
 prepositions, conjunctions, adverbs, particles — into your head and keeping them
-there. 225 cards,
+there. 247 cards,
 each opening with its peg — the acrostic with this card's slot lit — then a
 plain-words paragraph anyone could follow, then the bare pattern of the
 construction, then a test you can run on a text, and the Greek examples.
@@ -13,11 +13,11 @@ is due, this one drills the thing itself. Each links to the other.
 
 [hw]: https://github.com/claudekovalenko/seminary-homework-2026
 
-## The whole app in twenty-four words
+## The whole app in twenty-eight words
 
 > **Names · Calls · Fences · Describes · Gives · Points · Colours · Answers ·
 > Aims · Frames · Times · Views · Finishes · Orders · Runs · Ran · Foretells · Snaps · Stands ·
-> Replaces · Positions · Joins · Modifies · Cries**
+> Labels · Explains · Accompanies · Pairs · Replaces · Positions · Joins · Modifies · Cries**
 
 | | | |
 |---|---|---|
@@ -40,6 +40,10 @@ is due, this one drills the thing itself. Each links to the other.
 | Future Indicative | foretells — or commands, asks, states a rule, carries on | ch. 8 |
 | Aorist Indicative | snaps the event whole — or something not past at all | ch. 9 |
 | Perfect & Pluperfect | says the result still stands, now or then | ch. 9 |
+| Adjectival Participle | labels a noun — or becomes the noun | ch. 10 |
+| Adverbial Participle | explains the main verb — when, how, why, if, though, what for, what came of it | ch. 10 |
+| Other Verbal Participles | goes along with the main verb — or stands in for it | ch. 10 |
+| Periphrastic Participle | pairs with εἰμί to spell out a tense | ch. 10 |
 | Pronoun | stands in for a noun | ch. 12 |
 | Preposition | places one thing against another | ch. 12 |
 | Conjunction | joins words, clauses and sentences | ch. 12 |
@@ -217,6 +221,20 @@ and the card says so. The chart's own examples are on every tense-form card,
 plus the four pluperfects the chapter gives for the past state (εἰώθει, ᾔδεισαν,
 ἐπεποίθει, παρειστήκεισαν).
 
+**The participle — ch. 10**
+
+| | |
+|---|---|
+| Adjectival | **Which one · The one who** — attributive, substantival |
+| Adverbial | **When · By · -ly** — temporal, means, manner · **Because · If · Though** — cause, condition, concession · **To · So** — purpose, result |
+| Other verbal | **And · Meanwhile · Do!** — attendant circumstance, genitive absolute, imperatival · **Answered · Finished · That** — pleonastic, complementary, indirect discourse |
+| Periphrastic | **Is · Was · Will be** + present participle · **Has · Had · Will have** + perfect participle |
+
+The adverbial pegs are the English words the chart tells you to add — try each
+in front of the participle and the one that makes sense names the use. The
+temporal card keeps the chart's two rows together as two aspects: aorist
+(“after”) and present (“while”).
+
 **The little words — ch. 12**
 
 | | |
@@ -250,12 +268,12 @@ as 4:2) and the τῷ νῦν καιρῷ of Rom 3:26 (printed as 3:25).
   one street — the Spa, the Doorstep, the Fenced Yard, Swamp Road, the Harbour,
   the Signpost, the Paint Shop, the Roll Call, the Recording Booth, the Weather
   Station, the Clock Tower, the Camera Shop, the Racetrack, the Parade Ground,
-  the Broadcast Studio, the Video Archive, the Observatory, the Gallery, the Monument, the Theatre, the Bridge, the Junction, the Toolbox,
+  the Broadcast Studio, the Video Archive, the Observatory, the Gallery, the Monument, the Label Maker, the Information Desk, the Orchestra Pit, the Tandem, the Theatre, the Bridge, the Junction, the Toolbox,
   the Town Crier — and the board at the top shows every stop with every
-  object standing in it, all 225 at once. Walk into a stop and each group has its
+  object standing in it, all 247 at once. Walk into a stop and each group has its
   own scene. Nothing is drawn by hand: the stops come from `sets` and the objects
   from `cards`, so a new chapter adds itself. `#/picture`, `#/picture/dative`.
-- **Map** — the acrostics as tappable tiles, plus the 67 confusion pairs
+- **Map** — the acrostics as tappable tiles, plus the 77 confusion pairs
   that account for nearly every wrong answer.
 - **Learn** — every card, easiest tier first, hardest-first being exactly wrong.
   It opens with the **peg**: the whole key with this card's slot lit and the
@@ -490,8 +508,8 @@ and translation.
 The chapters set practice exercises but print no answers. Where an item is
 unambiguous it is in the quiz with a reasoned answer and a visible caveat: the
 app says on screen that the answer is reasoned rather than the book's, and worth
-checking in class. Seventy-three items are in — ch. 3's four, ch. 4's thirteen,
-ch. 6's thirteen, ch. 7's twenty-two, ch. 8's two, ch. 9's eleven and ch. 12's eight — covering the ones whose category the
+checking in class. Eighty-nine items are in — ch. 3's four, ch. 4's thirteen,
+ch. 6's thirteen, ch. 7's twenty-two, ch. 8's two, ch. 9's eleven, ch. 10's sixteen and ch. 12's eight — covering the ones whose category the
 chapters' own charts settle.
 **Spot it → Take the book's practice test** runs them as a test.
 
@@ -536,6 +554,13 @@ card, because the chart's categories genuinely overlap there: ἐβλήθη and
 Ch. 8's exercises are in as far as the pages went: Matt 26:63 ἐσιώπα
 (progressive imperfect, flagged arguable against iterative) and Mark 1:12
 ἐκβάλλει (historical present).
+
+Ch. 10's ten exercises — parse each underlined participle and name its use —
+make sixteen questions (Matt 19:22 underlines three, Matt 21:23 and Luke 9:25
+two each, Matt 28:19–20 three). Matt 19:22's ἔχων is filed with its ἦν as an
+imperfect periphrastic. Four are flagged arguable: βαπτίζοντες and διδάσκοντες
+in Matt 28:19–20 (means, or manner), γινώσκοντες in Rom 6:6 (cause, or attendant
+circumstance) and δοξαζόμενος in Luke 4:15 (result, or manner).
 
 ## A note on one of ch. 3's practice exercises
 

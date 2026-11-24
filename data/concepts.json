@@ -1,8 +1,8 @@
 {
   "book": "Going Deeper with New Testament Greek",
-  "chapter": "ch. 2–9 and 12 — the cases, the article, the adjective, the verb, its aspect and tense-forms, and the little words",
+  "chapter": "ch. 2–10 and 12 — the cases, the article, the adjective, the verb, its aspect and tense-forms, the participle, and the little words",
   "course": "Intermediate Greek (GREK 6003), Fall 2026",
-  "generated": "2026-11-11",
+  "generated": "2026-11-24",
   "notes": [
     "Every card carries a mnemonic hook, a plain one-line definition, a test you can actually run on a text, and real examples.",
     "eli5: the like-I'm-five line. It leads every card, above the pattern — plain words, a picture you can see, and no grammar terms at all.",
@@ -803,6 +803,150 @@
           "expand": "Intensive — the past results of a past action · Consummative — the completion of a past action · Past state — a past state with no antecedent action",
           "spot": "🪦",
           "scene": "The old plinths 🪦: one still showing what stood there then 🙏, one recording the march that had already gone into town 🚶, and one marking what everyone knew 💡."
+        }
+      ]
+    },
+    {
+      "id": "ptc-adjectival",
+      "name": "Adjectival Participle",
+      "verb": "Labels",
+      "does": "labels a noun — or becomes the noun",
+      "subtitle": "Two uses. The participle works like an adjective: it describes a noun, or it stands in for one.",
+      "eli5": "A doing-word wearing an adjective's coat. “The man WHO SOWED” — it tells you which man. Drop the man and “THE ONE WHO CONQUERS” is a person all by itself.",
+      "color": "#5d6d7e",
+      "classDate": "2026-11-24",
+      "bigIdea": "An adjectival participle does an adjective's two main jobs. Attributive: it modifies a noun it agrees with, usually with the article. Substantival: it has the article but no noun, and becomes the noun — “the one who …”.",
+      "masterMnemonic": "Which one · The one who.",
+      "masterMnemonicWhy": "Attributive answers “which one?” about a noun that is there — the enemy who sowed. Substantival is “the one who …” — there is no noun, the participle is it. Same two jobs as the adjective in ch. 5: sticks to the noun, or becomes the noun.",
+      "place": "🏷️",
+      "placeName": "The Label Maker",
+      "scene": "A label maker 🏷️ on the counter. Stick a label on a jar and it tells you which jar; peel it off and pin it up by itself, and the label is the thing.",
+      "groups": [
+        {
+          "id": "ptc-adj-uses",
+          "name": "Like an adjective",
+          "key": "Which one · The one who",
+          "mnemonic": "Which one · The one who — describes a noun, or is one.",
+          "expand": "Attributive (modifies an expressed noun) · Substantival (a virtual noun)",
+          "spot": "🏷️",
+          "scene": "Two labels 🏷️: one stuck on a jar of seed 🫙 — the enemy who sowed it — and one pinned up alone with a crown on it 👑, the one who conquers."
+        }
+      ]
+    },
+    {
+      "id": "ptc-adverbial",
+      "name": "Adverbial Participle",
+      "verb": "Explains",
+      "does": "explains the main verb — when, how, why, if, though, what for, what came of it",
+      "subtitle": "Eight uses. The participle hangs on the main verb and answers a question about it; the English word you add tells you which.",
+      "eli5": "A doing-word that tells you more about the main doing. AFTER making the bread, he sat down. He came TO worship. Though BLIND, I now see. You find out which kind by trying little English words in front of it: after, by, because, if, though, to, so.",
+      "color": "#1e8449",
+      "classDate": "2026-11-24",
+      "bigIdea": "An adverbial participle has no article and modifies the main verb. Context — not the form — says how: time, means, manner, cause, condition, concession, purpose or result. Each has an English word the chart tells you to add, and the one that makes sense is the answer.",
+      "masterMnemonic": "When · By · -ly — Because · If · Though — To · So.",
+      "masterMnemonicWhy": "These are the words you add in English, in the chart's order: when/after/while (temporal), by (means), an -ly adverb (manner), because (cause), if (condition), though (concession), to — in order to (purpose), so — with the result that (result). Try each in front of the participle; the one that makes sense names the use.",
+      "place": "ℹ️",
+      "placeName": "The Information Desk",
+      "scene": "An information desk ℹ️ where every question about the main verb gets an answer: a clock for when, a toolbox and a smile for how, a scale for why, if and though, and an arrow and a finish line for what for and what came of it.",
+      "groups": [
+        {
+          "id": "ptc-adv-how",
+          "name": "When and how",
+          "key": "When · By · -ly",
+          "mnemonic": "When · By · -ly — the time it happened, the tool that did it, the way it was done.",
+          "expand": "Temporal (after / while) · Means (by) · Manner (an adverb)",
+          "spot": "🕰️",
+          "scene": "The first window 🕰️: a clock ⏰ for when, a spanner 🔧 for by what means, and a beaming face 😊 for the manner — went out rejoicing."
+        },
+        {
+          "id": "ptc-adv-why",
+          "name": "Why, if, though",
+          "key": "Because · If · Though",
+          "mnemonic": "Because · If · Though — the reason, the condition, the obstacle.",
+          "expand": "Cause (because, since) · Condition (if) · Concession (although, even though)",
+          "spot": "⚖️",
+          "scene": "The second window ⚖️: a root 🌱 because, a fork in the road 🚦 if, and a wall it climbs over anyway 🧗 though."
+        },
+        {
+          "id": "ptc-adv-aim",
+          "name": "What for, and what came of it",
+          "key": "To · So",
+          "mnemonic": "To · So — what it aimed at, and what it actually got.",
+          "expand": "Purpose (in order to) · Result (with the result that)",
+          "spot": "🎯",
+          "scene": "The last window 🎯: a dartboard for the aim, in order to, and a trophy 🏆 for what actually came of it, so that."
+        }
+      ]
+    },
+    {
+      "id": "ptc-other",
+      "name": "Other Verbal Participles",
+      "verb": "Accompanies",
+      "does": "goes along with the main verb — or stands in for it",
+      "subtitle": "Six more verbal uses: three that stand beside the main verb, three that lean on a verb to finish its thought.",
+      "eli5": "Doing-words that tag along. “GET UP, take the child” — the getting up is an order too. “WHILE HE WAS SITTING, the disciples came” — a bit of background. Some say what someone said; some just finish a verb's sentence: “he stopped SPEAKING”.",
+      "color": "#7d3c98",
+      "classDate": "2026-11-24",
+      "bigIdea": "Beside the main verb: attendant circumstance (a second verb that borrows the main verb's mood — “Get up and take”), the genitive absolute (a genitive participle with its own genitive subject, giving the background), and the imperatival participle (a command with no main verb at all). Leaning on a verb: pleonastic (“answering, he said” — redundant), complementary (completes a verb of finishing or ceasing), and indirect discourse (an accusative, anarthrous participle reporting what was said or known).",
+      "masterMnemonic": "And · Meanwhile · Do! — Answered · Finished · That.",
+      "masterMnemonicWhy": "And: attendant circumstance turns into “… and …” with the main verb. Meanwhile: the genitive absolute sets the background scene. Do!: the imperatival participle is the command itself. Answered: the pleonastic ἀποκριθείς adds nothing to “said”. Finished: the complementary participle completes “stopped, finished”. That: indirect discourse comes out as “confesses THAT Jesus has come”.",
+      "place": "🎻",
+      "placeName": "The Orchestra Pit",
+      "scene": "The orchestra pit 🎻 under the stage. Nobody here sings the tune — they play along with the singer, fill in behind, or take over the line when the singer stops.",
+      "groups": [
+        {
+          "id": "ptc-oth-beside",
+          "name": "Beside the main verb",
+          "key": "And · Meanwhile · Do!",
+          "mnemonic": "And · Meanwhile · Do! — a second verb, the background, the order itself.",
+          "expand": "Attendant circumstance · Genitive absolute · Imperatival",
+          "spot": "🎼",
+          "scene": "The front row 🎼: a duet partner singing the same line ➕ and, a backdrop painter 🎨 meanwhile, and a conductor's baton 🪄 — do it!"
+        },
+        {
+          "id": "ptc-oth-lean",
+          "name": "Leaning on a verb",
+          "key": "Answered · Finished · That",
+          "mnemonic": "Answered · Finished · That — an echo, a full stop, a quotation.",
+          "expand": "Pleonastic · Complementary · Indirect discourse",
+          "spot": "🎶",
+          "scene": "The back row 🎶: an echo 🔁 answering-said, a final chord 🎵 finished speaking, and a page of quoted lyrics 💬 that."
+        }
+      ]
+    },
+    {
+      "id": "periphrastic",
+      "name": "Periphrastic Participle",
+      "verb": "Pairs",
+      "does": "pairs with εἰμί to spell out a tense",
+      "subtitle": "Six pairs: a form of εἰμί for the time, a participle for the picture.",
+      "eli5": "Two words doing one verb's job, like English “was teaching”. A bit of “to be” says when; the participle says doing or done.",
+      "color": "#b9770e",
+      "classDate": "2026-11-24",
+      "bigIdea": "A periphrastic construction is εἰμί plus a participle, together doing the work of one finite verb. The form of εἰμί sets the time — present, imperfect, future — and the participle sets the aspect: a present participle for ongoing action, a perfect participle for a completed action whose result stands.",
+      "masterMnemonic": "Is · Was · Will be — doing. Has · Had · Will have — done.",
+      "masterMnemonicWhy": "Read it as English: εἰμί is the “is / was / will be”, and the participle is the “-ing” (present participle) or the “-ed” (perfect participle). εἰσίν + διδάσκοντες = are teaching; ἦν + διδάσκων = was teaching; ἔσεσθε + μισούμενοι = will be hated; ἐστέ + σεσῳσμένοι = have been saved; ἦσαν + τεταγμένοι = had been appointed; ἔσται + λελυμένον = will have been loosed.",
+      "place": "🚲",
+      "placeName": "The Tandem",
+      "scene": "A tandem bicycle 🚲. The rider in front, εἰμί, steers — now, then, or later. The one behind pedals, still pedalling or already finished. One bike, one verb.",
+      "groups": [
+        {
+          "id": "periph-ing",
+          "name": "εἰμί + present participle",
+          "key": "Is · Was · Will be",
+          "mnemonic": "Is · Was · Will be — …ing.",
+          "expand": "Present (εἰμί) · Imperfect (ἤμην) · Future (ἔσομαι) — each with a present participle",
+          "spot": "🔄",
+          "scene": "The back rider still pedalling 🔄: on the road now ▶️, on yesterday's road ⏪, on tomorrow's road ⏩."
+        },
+        {
+          "id": "periph-ed",
+          "name": "εἰμί + perfect participle",
+          "key": "Has · Had · Will have",
+          "mnemonic": "Has · Had · Will have — …ed, and it stands.",
+          "expand": "Perfect (εἰμί) · Pluperfect (ἤμην) · Future perfect (ἔσομαι) — each with a perfect participle",
+          "spot": "🏁",
+          "scene": "The back rider with feet up, the ride done 🏁: home now 🏠, home by then 🕰️, home by the time you get there 📅."
         }
       ]
     },
@@ -9038,6 +9182,875 @@
       ]
     },
     {
+      "id": "ptc-attributive",
+      "set": "ptc-adjectival",
+      "group": "ptc-adj-uses",
+      "name": "Attributive Participle",
+      "pic": "🫙",
+      "eli5": "It points at a noun and says which one. Not just any enemy — the enemy WHO SOWED the weeds.",
+      "formula": {
+        "pattern": [
+          "(article) noun",
+          "article + participle"
+        ],
+        "filled": [
+          "ὁ ἐχθρός",
+          "ὁ σπείρας"
+        ]
+      },
+      "short": "Attributive",
+      "gist": "which one — describes a noun",
+      "tile": "Which one",
+      "oneLine": "The participle modifies a noun it agrees with, like an adjective, usually with the article.",
+      "mnemonic": "Which one · The one who — Which one: the label on the jar.",
+      "mnemonicWhy": "The noun is there and the participle sticks a label on it. In English it nearly always becomes a “who” or “which” clause: the enemy who sowed them.",
+      "spotIt": "Is there a noun the participle agrees with in gender, case and number? Usually an article in front of the participle too. Then translate “who / which …”.",
+      "bookDef": "Modifies an expressed noun (agreeing with it in gender, case, and number) and usually has a definite article.",
+      "examples": [
+        {
+          "ref": "Matt 13:39",
+          "greek": "ὁ δὲ ἐχθρὸς ὁ *σπείρας* αὐτά",
+          "english": "and the enemy *who sowed* them",
+          "note": "σπείρας is aorist active, nominative masculine singular, agreeing with ἐχθρός; the repeated article ὁ makes it attributive — which enemy? the one who sowed."
+        }
+      ],
+      "watchOut": "An attributive participle can sit in either attributive position, like an adjective: ὁ σπείρας ἐχθρός or ὁ ἐχθρὸς ὁ σπείρας. No article and no noun to agree with? It is probably adverbial.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-substantival",
+      "set": "ptc-adjectival",
+      "group": "ptc-adj-uses",
+      "name": "Substantival Participle",
+      "pic": "👑",
+      "eli5": "There is no noun to describe — the participle IS the person. “The one who conquers.”",
+      "formula": {
+        "pattern": [
+          "article + participle",
+          "(no noun)"
+        ],
+        "filled": [
+          "ὁ νικῶν",
+          "the one who conquers"
+        ]
+      },
+      "short": "Substantival",
+      "gist": "the one who … — it is the noun",
+      "tile": "The one who",
+      "oneLine": "The participle, usually with the article, stands in for a noun.",
+      "mnemonic": "Which one · The one who — The one who: the label pinned up on its own.",
+      "mnemonicWhy": "Take the noun away and the label is still something — “the conqueror”. Same as the adjective doing a noun's job in ch. 5: οἱ ἀγαθοί, the good ones.",
+      "spotIt": "Article + participle and no noun for it to agree with? Can it be the subject or object of the sentence? Translate “the one who …”.",
+      "bookDef": "Usually has a definite article but becomes a virtual noun (substantive).",
+      "examples": [
+        {
+          "ref": "Rev 21:7",
+          "greek": "ὁ *νικῶν* κληρονομήσει ταῦτα",
+          "english": "*The one who conquers* will inherit these things",
+          "note": "νικῶν is present active, nominative masculine singular, with the article and no noun: the participle is the subject of κληρονομήσει."
+        }
+      ],
+      "watchOut": "Attributive and substantival both usually have the article. The question is only: is there a noun next to it that it agrees with?",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-temporal",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-how",
+      "name": "Temporal Participle",
+      "pic": "⏰",
+      "eli5": "It tells you WHEN the main thing happened. After making something, he sat down. While he was walking past, he saw a man.",
+      "formula": {
+        "pattern": [
+          "participle",
+          "main verb"
+        ],
+        "filled": [
+          "ποιησάμενος — after making",
+          "ἐκάθισεν — he sat down"
+        ]
+      },
+      "short": "Temporal",
+      "gist": "when — after, while",
+      "tile": "When",
+      "oneLine": "The participle tells when the main verb's action happened — the aorist pictures it whole (“after”), the present as ongoing (“while, as”).",
+      "mnemonic": "When · By · -ly — When: the clock.",
+      "mnemonicWhy": "Try “when”, “after” or “while” in front of it. The participle's aspect picks the word: an aorist (perfective) usually comes out “after / when”, a present (imperfective) “while / as”.",
+      "spotIt": "No article, it hangs on the main verb, and a time word makes the best sense: when, after, while, as.",
+      "bookDef": "The aorist participle communicates perfective aspect, depicting an action as simply occurring or having occurred. The present participle communicates imperfective aspect, portraying an action as ongoing.",
+      "examples": [
+        {
+          "ref": "Heb 1:3",
+          "greek": "καθαρισμὸν τῶν ἁμαρτιῶν *ποιησάμενος* ἐκάθισεν",
+          "english": "*After making* purification for sins, he sat down",
+          "note": "ποιησάμενος is aorist middle, nominative masculine singular: perfective aspect, the purification seen as done — then he sat down."
+        },
+        {
+          "ref": "John 9:1",
+          "greek": "καὶ *παράγων* εἶδεν ἄνθρωπον",
+          "english": "*As he was passing by*, he saw a man",
+          "note": "παράγων is present active, nominative masculine singular: imperfective aspect, an action in progress when he saw the man."
+        }
+      ],
+      "watchOut": "Aspect, not time. An aorist participle is not automatically “before” — it pictures the action whole, and context usually puts it first. A present participle is not automatically “at the same time” — it pictures it as ongoing.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ],
+      "kindsLabel": "Two aspects",
+      "kinds": [
+        {
+          "name": "Perfective — aorist participle",
+          "note": "“after …, when …” — ποιησάμενος, Heb 1:3"
+        },
+        {
+          "name": "Imperfective — present participle",
+          "note": "“while …, as …” — παράγων, John 9:1"
+        }
+      ]
+    },
+    {
+      "id": "ptc-means",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-how",
+      "name": "Participle of Means",
+      "pic": "🔧",
+      "eli5": "It tells you HOW the main thing got done — what did it. Washed BY CALLING on his name.",
+      "formula": {
+        "pattern": [
+          "main verb",
+          "by + participle"
+        ],
+        "filled": [
+          "ἀπόλουσαι — be washed",
+          "ἐπικαλεσάμενος — by calling"
+        ]
+      },
+      "short": "Means",
+      "gist": "by — the tool that did it",
+      "tile": "By",
+      "oneLine": "The participle says how the main verb was accomplished — add “by” or “by means of”.",
+      "mnemonic": "When · By · -ly — By: the spanner.",
+      "mnemonicWhy": "Means is the tool. Put “by” in front and the main verb gets done through the participle's action: washed by calling.",
+      "spotIt": "Does “by” or “by means of” fit, and is the participle the thing that makes the main verb happen?",
+      "bookDef": "Answers the question “How?” the main verb was accomplished (add “by” or “by means of”).",
+      "examples": [
+        {
+          "ref": "Acts 22:16",
+          "greek": "ἀπόλουσαι τὰς ἁμαρτίας σου *ἐπικαλεσάμενος* τὸ ὄνομα αὐτοῦ",
+          "english": "Have your sins washed away *by calling* on the name of the Lord (NLT)",
+          "note": "ἐπικαλεσάμενος is aorist middle, nominative masculine singular. How are the sins washed away? By calling on his name — means."
+        }
+      ],
+      "watchOut": "Means and manner both answer “How?”. Means is the tool that gets it done (“by …”); manner is the way it looked (“-ly”, “…ing”).",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-manner",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-how",
+      "name": "Participle of Manner",
+      "pic": "😊",
+      "eli5": "It tells you what it was LIKE while the main thing happened. They went out REJOICING — happily.",
+      "formula": {
+        "pattern": [
+          "main verb",
+          "participle (= an adverb)"
+        ],
+        "filled": [
+          "ἐπορεύοντο — they went",
+          "χαίροντες — rejoicing"
+        ]
+      },
+      "short": "Manner",
+      "gist": "how it looked — often an -ly word",
+      "tile": "-ly",
+      "oneLine": "The participle says how the main verb was performed, and often translates as an adverb.",
+      "mnemonic": "When · By · -ly — -ly: the beaming face.",
+      "mnemonicWhy": "Manner is the mood of the thing, not the tool. If “-ly” works — they went out rejoicingly, joyfully — it is manner.",
+      "spotIt": "Does it describe the way, the attitude or the feeling of the main action, so that an adverb could replace it?",
+      "bookDef": "Answers the question “How?” the main verb was performed and is often translated as an adverb.",
+      "examples": [
+        {
+          "ref": "Acts 5:41",
+          "greek": "ἐπορεύοντο *χαίροντες*",
+          "english": "they went out … *rejoicing*",
+          "note": "χαίροντες is present active, nominative masculine plural. How did they go? Joyfully — the rejoicing is not what got them out, it is how they went: manner."
+        }
+      ],
+      "watchOut": "Not means: the rejoicing did not make them leave. Means makes the main verb happen; manner colours it.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-cause",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-why",
+      "name": "Causal Participle",
+      "pic": "🌱",
+      "eli5": "It tells you WHY. Since we belong to the day, we should stay awake.",
+      "formula": {
+        "pattern": [
+          "because + participle",
+          "main verb"
+        ],
+        "filled": [
+          "ὄντες — since we are",
+          "νήφωμεν — let us be sober"
+        ]
+      },
+      "short": "Cause",
+      "gist": "because, since — the reason",
+      "tile": "Because",
+      "oneLine": "The participle gives the cause, reason or grounds of the main verb — add “because”, “since” or “for”.",
+      "mnemonic": "Because · If · Though — Because: the root.",
+      "mnemonicWhy": "The root that the main verb grows out of. Put “because” or “since” in front: because we are of the day, we must be sober.",
+      "spotIt": "Does “because / since” fit, and does the participle give the reason for the main verb?",
+      "bookDef": "Answers the question “Why?” providing the cause, reason, or grounds by which an action is accomplished (add “because,” “since,” or “for”).",
+      "examples": [
+        {
+          "ref": "1 Thess 5:8",
+          "greek": "ἡμεῖς δὲ ἡμέρας *ὄντες* νήφωμεν",
+          "english": "But *since we are* of the day, we must be sober (NASB)",
+          "note": "ὄντες is present active, nominative masculine plural, εἰμί. Why be sober? Because we belong to the day — cause."
+        }
+      ],
+      "watchOut": "Cause and concession are opposites over the same ground: the main verb happens because of it, or in spite of it. Try both words and listen.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-condition",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-why",
+      "name": "Conditional Participle",
+      "pic": "🚦",
+      "eli5": "It says IF. Nothing is to be rejected — IF it is received with thanks.",
+      "formula": {
+        "pattern": [
+          "main verb",
+          "if + participle"
+        ],
+        "filled": [
+          "οὐδὲν ἀπόβλητον — nothing is to be rejected",
+          "λαμβανόμενον — if it is received"
+        ]
+      },
+      "short": "Condition",
+      "gist": "if — the protasis",
+      "tile": "If",
+      "oneLine": "The participial phrase is the “if” clause (protasis) of a conditional statement — add “if”.",
+      "mnemonic": "Because · If · Though — If: the fork in the road.",
+      "mnemonicWhy": "A fork in the road: the main verb holds only if you take this turning. Put “if” in front and the sentence becomes a condition.",
+      "spotIt": "Does “if” fit, and does the main verb hold only on that condition?",
+      "bookDef": "The participial phrase functions as the protasis (“if” clause) of a conditional statement (add “if”).",
+      "examples": [
+        {
+          "ref": "1 Tim 4:4",
+          "greek": "οὐδὲν ἀπόβλητον μετὰ εὐχαριστίας *λαμβανόμενον*",
+          "english": "nothing is to be rejected *if it is received* with thanksgiving",
+          "note": "λαμβανόμενον is present passive, nominative neuter singular, agreeing with οὐδέν. Nothing is to be rejected — on condition it is received with thanks."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-concession",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-why",
+      "name": "Concessive Participle",
+      "pic": "🧗",
+      "eli5": "It says THOUGH. Though I was blind, now I see — it happened anyway.",
+      "formula": {
+        "pattern": [
+          "though + participle",
+          "main verb (anyway)"
+        ],
+        "filled": [
+          "τυφλὸς ὤν — though I was blind",
+          "βλέπω — I see"
+        ]
+      },
+      "short": "Concession",
+      "gist": "although — in spite of it",
+      "tile": "Though",
+      "oneLine": "The main verb happens in spite of what the participle says — add “although”, “even though” or “though”.",
+      "mnemonic": "Because · If · Though — Though: the wall it climbs anyway.",
+      "mnemonicWhy": "The participle is the obstacle and the main verb climbs over it. Put “although” in front and listen for the clash: blind — and yet I see.",
+      "spotIt": "Does “although / even though” fit, with the main verb going against what the participle would lead you to expect? Look for καίπερ, which marks it outright.",
+      "bookDef": "The action of the main verb takes place in spite of the circumstances related to the participle (add “although,” “even though,” or “though”).",
+      "examples": [
+        {
+          "ref": "John 9:25",
+          "greek": "τυφλὸς *ὢν* ἄρτι βλέπω",
+          "english": "*though I was* blind, now I see (ESV)",
+          "note": "ὤν is present active, nominative masculine singular, εἰμί. Blind — and yet he sees: the main verb happens in spite of the participle."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-purpose",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-aim",
+      "name": "Participle of Purpose",
+      "pic": "🎯",
+      "eli5": "It says what the main thing was FOR. He came to Jerusalem TO WORSHIP.",
+      "formula": {
+        "pattern": [
+          "main verb",
+          "to + participle"
+        ],
+        "filled": [
+          "ἐληλύθει — he had come",
+          "προσκυνήσων — to worship"
+        ]
+      },
+      "short": "Purpose",
+      "gist": "in order to — the aim",
+      "tile": "To",
+      "oneLine": "The participle gives the purpose of the main verb's action — add “in order to”, “so that” or “that”.",
+      "mnemonic": "To · So — To: the dartboard.",
+      "mnemonicWhy": "The aim, whether it hits or not. Often a future participle after a verb of going or coming — the trip is for the participle.",
+      "spotIt": "Does “in order to” fit, and is the participle what the main verb aimed at? A future participle, or one after a verb of motion, is a strong hint.",
+      "bookDef": "Indicates the purpose of the main verb’s action (add “in order to,” “so that,” or “that”).",
+      "examples": [
+        {
+          "ref": "Acts 8:27",
+          "greek": "ὃς ἐληλύθει *προσκυνήσων* εἰς Ἰερουσαλήμ",
+          "english": "He had come *to worship* in Jerusalem",
+          "note": "προσκυνήσων is future active, nominative masculine singular: a future participle after a verb of coming — the reason for the trip."
+        }
+      ],
+      "watchOut": "Purpose is intended, result is actual. Purpose says what it was for; result says what came of it.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-result",
+      "set": "ptc-adverbial",
+      "group": "ptc-adv-aim",
+      "name": "Participle of Result",
+      "pic": "🏆",
+      "eli5": "It says what actually CAME OF the main thing. Mature and complete — and so lacking nothing.",
+      "formula": {
+        "pattern": [
+          "main verb",
+          "so that + participle"
+        ],
+        "filled": [
+          "ἦτε τέλειοι — you may be mature",
+          "λειπόμενοι — (as a result) lacking"
+        ]
+      },
+      "short": "Result",
+      "gist": "with the result that — what came of it",
+      "tile": "So",
+      "oneLine": "The participle gives the actual result — not merely the intended one — of the main verb's action: add “so that”, “with the result that” or “that”.",
+      "mnemonic": "To · So — So: the trophy.",
+      "mnemonicWhy": "The trophy is what you actually won, not what you aimed for. If “and as a result” fits, it is result.",
+      "spotIt": "Does “with the result that / and so” fit, the participle following from the main verb rather than being its goal? It usually comes after the main verb.",
+      "bookDef": "Indicates the actual result (and not merely the intended result) of the main verb’s action (add “so that,” “with the result that,” or “that”).",
+      "examples": [
+        {
+          "ref": "Jas 1:4",
+          "greek": "ἵνα ἦτε τέλειοι καὶ ὁλόκληροι ἐν μηδενὶ *λειπόμενοι*",
+          "english": "so that you may be mature and complete, *[and as a result] lacking* nothing",
+          "note": "λειπόμενοι is present passive, nominative masculine plural: being complete leads to lacking nothing — result."
+        }
+      ],
+      "watchOut": "“So that” is on both lists. Ask: was it the aim, or is it what followed?",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-attendant",
+      "set": "ptc-other",
+      "group": "ptc-oth-beside",
+      "name": "Attendant Circumstance Participle",
+      "pic": "➕",
+      "eli5": "It is a second order or a second action riding along with the main one. “Get up! Take the child.” Getting up is part of the order too.",
+      "formula": {
+        "pattern": [
+          "participle (… and)",
+          "main verb (same mood)"
+        ],
+        "filled": [
+          "ἐγερθείς — get up",
+          "παράλαβε — take!"
+        ]
+      },
+      "short": "Attendant",
+      "gist": "… and … — a second main verb",
+      "tile": "And",
+      "oneLine": "The participle is coordinate to the main verb and takes on its mood — indicative, imperative or subjunctive.",
+      "mnemonic": "And · Meanwhile · Do! — And: the duet partner.",
+      "mnemonicWhy": "It sings the same line as the main verb, so English makes it a second main verb joined by “and”. If the main verb is a command, so is this.",
+      "spotIt": "Typically an aorist participle before an aorist main verb, often an imperative, often a verb of motion (go, rise, come). Does “… and …” with the main verb's mood read better than “after …”?",
+      "bookDef": "Coordinate to the main verb, thus taking on the mood of this verb (whether indicative, imperative, or subjunctive).",
+      "examples": [
+        {
+          "ref": "Matt 2:13",
+          "greek": "*ἐγερθεὶς* παράλαβε τὸ παιδίον",
+          "english": "*Get up!* Take the child",
+          "note": "ἐγερθείς is aorist passive, nominative masculine singular, in front of the aorist imperative παράλαβε. It borrows the command: get up, and take."
+        }
+      ],
+      "watchOut": "Not the same as temporal. “After getting up, take the child” makes the getting up optional background; attendant circumstance makes it part of the order. Matt 28:19's πορευθέντες is the famous case: “Go and make disciples.”",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-gen-absolute",
+      "set": "ptc-other",
+      "group": "ptc-oth-beside",
+      "name": "Genitive Absolute",
+      "pic": "🎨",
+      "eli5": "A little background scene in the genitive, with its own subject: WHILE HE WAS SITTING, the disciples came to him.",
+      "formula": {
+        "pattern": [
+          "genitive noun/pronoun + genitive participle",
+          "main clause"
+        ],
+        "filled": [
+          "καθημένου αὐτοῦ — while he was sitting",
+          "προσῆλθον οἱ μαθηταί — the disciples came"
+        ]
+      },
+      "short": "Genitive absolute",
+      "gist": "while … — background, in the genitive",
+      "tile": "Meanwhile",
+      "oneLine": "An adverbial participle in the genitive, with its own genitive subject, setting the background for the main clause.",
+      "mnemonic": "And · Meanwhile · Do! — Meanwhile: the backdrop.",
+      "mnemonicWhy": "“Absolute” means loosed — the phrase is not tied grammatically to the main clause. The backdrop painter works meanwhile, in the genitive, with a subject of its own.",
+      "spotIt": "A participle in the genitive, with a noun or pronoun in the genitive as its subject, usually at the start, and that subject is not the subject of the main verb. Mostly temporal: “while / when …”.",
+      "bookDef": "A special use of the adverbial participle found in the genitive case that provides background information.",
+      "examples": [
+        {
+          "ref": "Matt 24:3",
+          "greek": "*καθημένου* δὲ αὐτοῦ … προσῆλθον αὐτῷ οἱ μαθηταί",
+          "english": "*While he was sitting* … the disciples approached him",
+          "note": "καθημένου is present middle, genitive masculine singular, with its subject αὐτοῦ: the disciples are the subject of the main verb, so the background scene goes into the genitive."
+        }
+      ],
+      "watchOut": "A genitive participle is not always absolute — it may simply agree with a genitive noun (ἀκούω takes a genitive). Absolute means it has its own subject and is not a piece of the main clause.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-imperatival",
+      "set": "ptc-other",
+      "group": "ptc-oth-beside",
+      "name": "Imperatival Participle",
+      "pic": "🪄",
+      "eli5": "The participle is the order itself — there is no other verb giving it. “Wives, submit.”",
+      "formula": {
+        "pattern": [
+          "(vocative)",
+          "participle = command"
+        ],
+        "filled": [
+          "αἱ γυναῖκες — wives",
+          "ὑποτασσόμεναι — submit!"
+        ]
+      },
+      "short": "Imperatival",
+      "gist": "do it! — a command on its own",
+      "tile": "Do!",
+      "oneLine": "The participle stands independently as an imperative.",
+      "mnemonic": "And · Meanwhile · Do! — Do!: the conductor's baton.",
+      "mnemonicWhy": "The conductor's baton gives the order with no singer in sight. Look for the main verb the participle should hang on — if there is none, it is the command.",
+      "spotIt": "Is there no finite verb for the participle to depend on, and does the context call for a command? Common in the household codes of Romans 12 and 1 Peter.",
+      "bookDef": "The participle functions independently as an imperative.",
+      "examples": [
+        {
+          "ref": "1 Pet 3:1",
+          "greek": "[αἱ] γυναῖκες, *ὑποτασσόμεναι* τοῖς ἰδίοις ἀνδράσιν",
+          "english": "Wives … *submit yourselves* to your own husbands",
+          "note": "ὑποτασσόμεναι is present middle, nominative feminine plural. No main verb to lean on: the participle carries the command itself."
+        }
+      ],
+      "watchOut": "Attendant circumstance can also come out as a command, but it borrows that from a real imperative next to it. The imperatival participle has none.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-pleonastic",
+      "set": "ptc-other",
+      "group": "ptc-oth-lean",
+      "name": "Pleonastic Participle",
+      "pic": "🔁",
+      "eli5": "A word that says the same thing twice. “Answering, he said” — English just says “he said”.",
+      "formula": {
+        "pattern": [
+          "ἀποκριθείς / λέγων",
+          "verb of saying"
+        ],
+        "filled": [
+          "ἀποκριθείς — answering",
+          "εἶπεν — he said"
+        ]
+      },
+      "short": "Pleonastic",
+      "gist": "answering, he said — redundant",
+      "tile": "Answered",
+      "oneLine": "A redundant participle, usually ἀποκριθείς or λέγων, often left untranslated.",
+      "mnemonic": "Answered · Finished · That — Answered: the echo.",
+      "mnemonicWhy": "Pleonasm is saying more than you need. The echo repeats what “said” already says, so the translation drops it.",
+      "spotIt": "Is it ἀποκριθείς or λέγων, next to another verb of speaking, adding nothing you would miss?",
+      "bookDef": "A redundant expression usually employing ἀποκριθείς or λέγων, often untranslated, as in example.",
+      "examples": [
+        {
+          "ref": "Matt 15:15",
+          "greek": "*ἀποκριθεὶς* δὲ ὁ Πέτρος εἶπεν αὐτῷ",
+          "english": "but Peter said to him (ESV)",
+          "note": "ἀποκριθείς is aorist passive (deponent), nominative masculine singular, ἀποκρίνομαι. “Answering, Peter said” — the ESV leaves it out."
+        }
+      ],
+      "watchOut": "ἀποκριθείς looks like an aorist temporal participle (“after answering”), but there are not two actions — the answering is the saying.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-complementary",
+      "set": "ptc-other",
+      "group": "ptc-oth-lean",
+      "name": "Complementary Participle",
+      "pic": "🎵",
+      "eli5": "It finishes the main verb's sentence. “He stopped …” — stopped what? SPEAKING.",
+      "formula": {
+        "pattern": [
+          "verb of finishing / ceasing",
+          "participle"
+        ],
+        "filled": [
+          "ἐπαύσατο — he finished",
+          "λαλῶν — speaking"
+        ]
+      },
+      "short": "Complementary",
+      "gist": "finished …ing — completes the verb",
+      "tile": "Finished",
+      "oneLine": "The participle completes the idea of another (main) verb, usually a verb of completion.",
+      "mnemonic": "Answered · Finished · That — Finished: the final chord.",
+      "mnemonicWhy": "A verb like “stop” or “finish” is left hanging without something to stop; the participle completes it, the way an infinitive completes “want”.",
+      "spotIt": "Is the main verb one of finishing, ceasing or continuing (παύομαι, τελέω, ἐπιμένω …), and would it be incomplete without the participle?",
+      "bookDef": "Completes the idea of another (main) verb, usually verbs of completion.",
+      "examples": [
+        {
+          "ref": "Luke 5:4",
+          "greek": "ὡς δὲ ἐπαύσατο *λαλῶν*",
+          "english": "When he had finished *speaking*",
+          "note": "λαλῶν is present active, nominative masculine singular. ἐπαύσατο on its own says nothing; λαλῶν tells you what he finished."
+        }
+      ],
+      "watchOut": "Complementary completes a verb of finishing; indirect discourse completes a verb of saying, knowing or confessing, and is in the accusative.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-indirect-discourse",
+      "set": "ptc-other",
+      "group": "ptc-oth-lean",
+      "name": "Participle in Indirect Discourse",
+      "pic": "💬",
+      "eli5": "It reports what someone said or believed. Every spirit that confesses THAT Jesus HAS COME in the flesh.",
+      "formula": {
+        "pattern": [
+          "verb of saying / knowing",
+          "accusative + anarthrous accusative participle"
+        ],
+        "filled": [
+          "ὁμολογεῖ — confesses",
+          "Ἰησοῦν … ἐληλυθότα — that Jesus has come"
+        ]
+      },
+      "short": "Indirect discourse",
+      "gist": "that … — a reported statement",
+      "tile": "That",
+      "oneLine": "The participle gives the content of what someone said, knew or perceived. It is accusative and anarthrous.",
+      "mnemonic": "Answered · Finished · That — That: the quoted lyrics.",
+      "mnemonicWhy": "Turn it into a “that”-clause: confesses Jesus-having-come = confesses that Jesus has come. The accusative is the subject inside the quote, the participle its verb.",
+      "spotIt": "After a verb of saying, confessing, knowing or perceiving, is there an accusative noun with an accusative participle and no article? Translate with “that”.",
+      "bookDef": "A statement of what someone said. The participle will be in the accusative case and will be anarthrous.",
+      "examples": [
+        {
+          "ref": "1 John 4:2",
+          "greek": "πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ *ἐληλυθότα* ἐκ τοῦ θεοῦ ἐστιν",
+          "english": "Every spirit that confesses that Jesus Christ *has come* in the flesh is from God",
+          "note": "ἐληλυθότα is perfect active, accusative masculine singular, anarthrous, after ὁμολογεῖ: what is confessed is that Jesus has come."
+        }
+      ],
+      "watchOut": "An accusative participle with the article is not this — τὸν ἐληλυθότα would be “the one who has come”, substantival.",
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-periph-present",
+      "set": "periphrastic",
+      "group": "periph-ing",
+      "name": "Present Periphrastic",
+      "pic": "▶️",
+      "eli5": "Two words, one verb: a bit of “to be” for the time, and a participle for the doing — like English “are teaching”.",
+      "formula": {
+        "pattern": [
+          "εἰσίν",
+          "διδάσκοντες"
+        ],
+        "filled": [
+          "are",
+          "teaching"
+        ]
+      },
+      "short": "Present",
+      "gist": "is …ing",
+      "tile": "Is",
+      "oneLine": "Present of εἰμί + present participle.",
+      "mnemonic": "Is · Was · Will be — Is: on the road now.",
+      "mnemonicWhy": "εἰμί in the present + the -ing participle = English “are teaching”, word for word.",
+      "spotIt": "A form of εἰμί with a participle that belongs with it (usually nearby, agreeing with the subject), the two reading as one verb. The form of εἰμί gives the time; the participle — present or perfect — gives the aspect.",
+      "bookDef": "Present of εἰμί + present ptc",
+      "examples": [
+        {
+          "ref": "Acts 5:25",
+          "greek": "οἱ ἄνδρες … *εἰσὶν* … *διδάσκοντες* τὸν λαόν",
+          "english": "The men … *are* … *teaching* the people",
+          "note": "εἰσίν is present of εἰμί, διδάσκοντες present active participle, nominative masculine plural: together a present, “are teaching”."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ],
+      "watchOut": "Not every εἰμί next to a participle is periphrastic. If the participle is attributive or substantival (with an article, or doing a noun's job), εἰμί is just “is”."
+    },
+    {
+      "id": "ptc-periph-imperfect",
+      "set": "periphrastic",
+      "group": "periph-ing",
+      "name": "Imperfect Periphrastic",
+      "pic": "⏪",
+      "eli5": "Two words, one verb: a bit of “to be” for the time, and a participle for the doing — like English “was teaching”.",
+      "formula": {
+        "pattern": [
+          "ἦν",
+          "διδάσκων"
+        ],
+        "filled": [
+          "was",
+          "teaching"
+        ]
+      },
+      "short": "Imperfect",
+      "gist": "was …ing",
+      "tile": "Was",
+      "oneLine": "Imperfect of εἰμί (ἤμην) + present participle.",
+      "mnemonic": "Is · Was · Will be — Was: on yesterday's road.",
+      "mnemonicWhy": "ἦν is “was”, διδάσκων is “teaching”: “was teaching”. The most common periphrastic in the NT.",
+      "spotIt": "A form of εἰμί with a participle that belongs with it (usually nearby, agreeing with the subject), the two reading as one verb. The form of εἰμί gives the time; the participle — present or perfect — gives the aspect.",
+      "bookDef": "Imperfect of εἰμί [ἤμην] + present ptc",
+      "examples": [
+        {
+          "ref": "Matt 7:29",
+          "greek": "*ἦν* γὰρ *διδάσκων* αὐτούς",
+          "english": "for *he was teaching* them",
+          "note": "ἦν is imperfect of εἰμί, διδάσκων present active participle, nominative masculine singular: together an imperfect, “was teaching”."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-periph-future",
+      "set": "periphrastic",
+      "group": "periph-ing",
+      "name": "Future Periphrastic",
+      "pic": "⏩",
+      "eli5": "Two words, one verb: a bit of “to be” for the time, and a participle for the doing — like English “you will be hated”.",
+      "formula": {
+        "pattern": [
+          "ἔσεσθε",
+          "μισούμενοι"
+        ],
+        "filled": [
+          "you will be",
+          "hated"
+        ]
+      },
+      "short": "Future",
+      "gist": "will be …ing",
+      "tile": "Will be",
+      "oneLine": "Future of εἰμί (ἔσομαι) + present participle.",
+      "mnemonic": "Is · Was · Will be — Will be: on tomorrow's road.",
+      "mnemonicWhy": "ἔσομαι is “will be”, and the present participle keeps it going: you will be hated, and go on being hated.",
+      "spotIt": "A form of εἰμί with a participle that belongs with it (usually nearby, agreeing with the subject), the two reading as one verb. The form of εἰμί gives the time; the participle — present or perfect — gives the aspect.",
+      "bookDef": "Future of εἰμί [ἔσομαι] + present ptc",
+      "examples": [
+        {
+          "ref": "Matt 10:22",
+          "greek": "καὶ *ἔσεσθε μισούμενοι* ὑπὸ πάντων διὰ τὸ ὄνομά μου",
+          "english": "*You will be hated* by everyone because of my name",
+          "note": "ἔσεσθε is future of εἰμί, μισούμενοι present passive participle, nominative masculine plural: “you will be (being) hated” — ongoing hatred, in the future."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-periph-perfect",
+      "set": "periphrastic",
+      "group": "periph-ed",
+      "name": "Perfect Periphrastic",
+      "pic": "🏠",
+      "eli5": "Two words, one verb: a bit of “to be” for the time, and a participle for the doing — like English “you are saved”.",
+      "formula": {
+        "pattern": [
+          "ἐστέ",
+          "σεσῳσμένοι"
+        ],
+        "filled": [
+          "you are",
+          "saved"
+        ]
+      },
+      "short": "Perfect",
+      "gist": "has been …ed",
+      "tile": "Has",
+      "oneLine": "Present of εἰμί + perfect participle.",
+      "mnemonic": "Has · Had · Will have — Has: home now.",
+      "mnemonicWhy": "Present εἰμί + perfect participle = a perfect: the action done, the result standing now. “You are (in the state of having been) saved.”",
+      "spotIt": "A form of εἰμί with a participle that belongs with it (usually nearby, agreeing with the subject), the two reading as one verb. The form of εἰμί gives the time; the participle — present or perfect — gives the aspect.",
+      "bookDef": "Present of εἰμί + perfect ptc",
+      "examples": [
+        {
+          "ref": "Eph 2:8",
+          "greek": "τῇ γὰρ χάριτί *ἐστε σεσῳσμένοι* διὰ πίστεως",
+          "english": "For by grace *you are saved* through faith (ESV)",
+          "note": "ἐστέ is present of εἰμί, σεσῳσμένοι perfect passive participle, nominative masculine plural: a perfect — saved, and still standing saved."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ],
+      "watchOut": "Present εἰμί + present participle is the present periphrastic; present εἰμί + perfect participle is the perfect. Look at the participle, not at εἰμί."
+    },
+    {
+      "id": "ptc-periph-pluperfect",
+      "set": "periphrastic",
+      "group": "periph-ed",
+      "name": "Pluperfect Periphrastic",
+      "pic": "🕰️",
+      "eli5": "Two words, one verb: a bit of “to be” for the time, and a participle for the doing — like English “were appointed”.",
+      "formula": {
+        "pattern": [
+          "ἦσαν",
+          "τεταγμένοι"
+        ],
+        "filled": [
+          "were",
+          "appointed"
+        ]
+      },
+      "short": "Pluperfect",
+      "gist": "had been …ed",
+      "tile": "Had",
+      "oneLine": "Imperfect of εἰμί (ἤμην) + perfect participle.",
+      "mnemonic": "Has · Had · Will have — Had: home by then.",
+      "mnemonicWhy": "Imperfect εἰμί (“was / were”) + perfect participle = a pluperfect: the result already standing at a point in the past.",
+      "spotIt": "A form of εἰμί with a participle that belongs with it (usually nearby, agreeing with the subject), the two reading as one verb. The form of εἰμί gives the time; the participle — present or perfect — gives the aspect.",
+      "bookDef": "Imperfect of εἰμί [ἤμην] + perfect ptc",
+      "examples": [
+        {
+          "ref": "Acts 13:48",
+          "greek": "ἐπίστευσαν ὅσοι *ἦσαν τεταγμένοι* εἰς ζωὴν αἰώνιον",
+          "english": "all who *were appointed* to eternal life believed",
+          "note": "ἦσαν is imperfect of εἰμί, τεταγμένοι perfect passive participle, nominative masculine plural: a pluperfect — they had been appointed, and stood appointed, when they believed."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
+      "id": "ptc-periph-future-perfect",
+      "set": "periphrastic",
+      "group": "periph-ed",
+      "name": "Future Perfect Periphrastic",
+      "pic": "📅",
+      "eli5": "Two words, one verb: a bit of “to be” for the time, and a participle for the doing — like English “shall have been loosed”.",
+      "formula": {
+        "pattern": [
+          "ἔσται",
+          "λελυμένον"
+        ],
+        "filled": [
+          "shall have been",
+          "loosed"
+        ]
+      },
+      "short": "Future Perfect",
+      "gist": "will have been …ed",
+      "tile": "Will have",
+      "oneLine": "Future of εἰμί (ἔσομαι) + perfect participle.",
+      "mnemonic": "Has · Had · Will have — Will have: home by the time you get there.",
+      "mnemonicWhy": "Future εἰμί + perfect participle = a future perfect, which Greek barely has any other way: “will have been loosed”.",
+      "spotIt": "A form of εἰμί with a participle that belongs with it (usually nearby, agreeing with the subject), the two reading as one verb. The form of εἰμί gives the time; the participle — present or perfect — gives the aspect.",
+      "bookDef": "Future of εἰμί [ἔσομαι] + perfect ptc",
+      "examples": [
+        {
+          "ref": "Matt 16:19",
+          "greek": "ὃ ἐὰν λύσῃς ἐπὶ τῆς γῆς *ἔσται λελυμένον* ἐν τοῖς οὐρανοῖς",
+          "english": "Whatever you loose on earth *shall have been loosed* in heaven (NASB)",
+          "note": "ἔσται is future of εἰμί, λελυμένον perfect passive participle, nominative neuter singular: a future perfect — by then it will already stand loosed in heaven."
+        }
+      ],
+      "tags": [
+        "participle",
+        "ch-10"
+      ]
+    },
+    {
       "id": "pron-personal",
       "set": "pronoun",
       "group": "pronoun-kinds",
@@ -12331,6 +13344,116 @@
       "test": "Look at the form.",
       "answer": "Both stress the state a past action left. A present form (ἀπέχουσιν) ⇒ perfective present. A perfect form (ἀφέωνται) ⇒ intensive perfect.",
       "example": "ἀπέχουσιν (Matt 6:2) · ἀφέωνται (Luke 5:20)."
+    },
+    {
+      "id": "ptc-attr-or-subst",
+      "pair": [
+        "ptc-attributive",
+        "ptc-substantival"
+      ],
+      "question": "Article + participle — attributive or substantival?",
+      "test": "Is there a noun next to it that it agrees with?",
+      "answer": "A noun it agrees with ⇒ attributive (“the enemy who sowed”). No noun — the participle is the thing ⇒ substantival (“the one who conquers”).",
+      "example": "ὁ ἐχθρὸς ὁ σπείρας (Matt 13:39) · ὁ νικῶν (Rev 21:7)."
+    },
+    {
+      "id": "ptc-means-or-manner",
+      "pair": [
+        "ptc-means",
+        "ptc-manner"
+      ],
+      "question": "“How?” — means or manner?",
+      "test": "Is it the tool that got the main verb done, or the way it looked?",
+      "answer": "It makes the main verb happen ⇒ means, “by …”. It only colours it — an adverb would do ⇒ manner.",
+      "example": "ἐπικαλεσάμενος, by calling (Acts 22:16) · χαίροντες, rejoicing (Acts 5:41)."
+    },
+    {
+      "id": "ptc-purpose-or-result",
+      "pair": [
+        "ptc-purpose",
+        "ptc-result"
+      ],
+      "question": "“So that” — purpose or result?",
+      "test": "Was it the aim, or what actually came of it?",
+      "answer": "Aimed at ⇒ purpose (often a future participle after a verb of motion). What followed ⇒ result.",
+      "example": "προσκυνήσων, to worship (Acts 8:27) · λειπόμενοι, and so lacking (Jas 1:4)."
+    },
+    {
+      "id": "ptc-cause-or-concession",
+      "pair": [
+        "ptc-cause",
+        "ptc-concession"
+      ],
+      "question": "Cause or concession?",
+      "test": "Put “because” in front, then “although”. Which one does the main verb agree with?",
+      "answer": "The main verb follows from it ⇒ cause. The main verb happens in spite of it ⇒ concession.",
+      "example": "ἡμέρας ὄντες νήφωμεν, since we are of the day (1 Thess 5:8) · τυφλὸς ὤν, though blind (John 9:25)."
+    },
+    {
+      "id": "ptc-attendant-or-temporal",
+      "pair": [
+        "ptc-attendant",
+        "ptc-temporal"
+      ],
+      "question": "Aorist participle before the main verb — attendant circumstance or temporal?",
+      "test": "Is it part of the same order or report (“… and …”), or just setting the time (“after …”)?",
+      "answer": "It borrows the main verb's mood and reads as a second main verb ⇒ attendant circumstance. It only says when ⇒ temporal.",
+      "example": "ἐγερθεὶς παράλαβε, get up and take (Matt 2:13) · ποιησάμενος ἐκάθισεν, after making … he sat (Heb 1:3)."
+    },
+    {
+      "id": "ptc-genabs-or-temporal",
+      "pair": [
+        "ptc-gen-absolute",
+        "ptc-temporal"
+      ],
+      "question": "“While he was …” — genitive absolute or temporal?",
+      "test": "What case is the participle, and does it have a subject of its own?",
+      "answer": "Genitive, with its own genitive subject that is not the main verb's ⇒ genitive absolute. Agrees with the main verb's subject ⇒ temporal.",
+      "example": "καθημένου αὐτοῦ … προσῆλθον οἱ μαθηταί (Matt 24:3) · παράγων εἶδεν (John 9:1)."
+    },
+    {
+      "id": "ptc-imperatival-or-attendant",
+      "pair": [
+        "ptc-imperatival",
+        "ptc-attendant"
+      ],
+      "question": "A participle as a command — imperatival or attendant circumstance?",
+      "test": "Is there a real imperative next to it?",
+      "answer": "Yes, and the participle borrows its mood ⇒ attendant circumstance. No main verb at all ⇒ imperatival.",
+      "example": "ἐγερθεὶς παράλαβε (Matt 2:13) · γυναῖκες, ὑποτασσόμεναι (1 Pet 3:1)."
+    },
+    {
+      "id": "ptc-pleonastic-or-temporal",
+      "pair": [
+        "ptc-pleonastic",
+        "ptc-temporal"
+      ],
+      "question": "ἀποκριθεὶς … εἶπεν — pleonastic or temporal?",
+      "test": "Are there two actions, or one said twice?",
+      "answer": "ἀποκριθείς / λέγων beside a verb of saying, adding nothing ⇒ pleonastic. A separate earlier action ⇒ temporal.",
+      "example": "ἀποκριθεὶς δὲ ὁ Πέτρος εἶπεν (Matt 15:15)."
+    },
+    {
+      "id": "ptc-complementary-or-indirect",
+      "pair": [
+        "ptc-complementary",
+        "ptc-indirect-discourse"
+      ],
+      "question": "A participle finishing the verb — complementary or indirect discourse?",
+      "test": "What kind of verb, and what case is the participle?",
+      "answer": "A verb of finishing or ceasing ⇒ complementary. A verb of saying, knowing or confessing, with an anarthrous accusative participle ⇒ indirect discourse (“that …”).",
+      "example": "ἐπαύσατο λαλῶν (Luke 5:4) · ὁμολογεῖ Ἰησοῦν … ἐληλυθότα (1 John 4:2)."
+    },
+    {
+      "id": "periph-imperfect-or-pluperfect",
+      "pair": [
+        "ptc-periph-imperfect",
+        "ptc-periph-pluperfect"
+      ],
+      "question": "ἦν + participle — imperfect or pluperfect periphrastic?",
+      "test": "Is the participle present or perfect?",
+      "answer": "Present participle ⇒ imperfect, “was …ing”. Perfect participle (reduplicated) ⇒ pluperfect, “had been …ed”.",
+      "example": "ἦν διδάσκων (Matt 7:29) · ἦσαν τεταγμένοι (Acts 13:48)."
     }
   ],
   "extraQuiz": [
@@ -13270,11 +14393,171 @@
       "answer": "pron-personal",
       "why": "ὑμῶν is the genitive plural of σύ — personal pronoun, “you (all)”, the object of περί (“concerning, for”). ὑ has the u of YOU.",
       "unofficial": true
+    },
+    {
+      "prompt": "Although he wanted to put him to death, he feared the crowd",
+      "greek": "καὶ *θέλων* αὐτὸν ἀποκτεῖναι ἐφοβήθη τὸν ὄχλον (Matt 14:5)",
+      "english": "Although he wanted to put him to death, he feared the crowd",
+      "ref": "ch. 10 practice 1",
+      "target": "θέλων",
+      "answer": "ptc-concession",
+      "why": "Present active participle, nominative masculine singular, θέλω. Herod wanted John dead and still held back: the fear wins in spite of the wanting — concessive, “although he wanted”.",
+      "unofficial": true
+    },
+    {
+      "prompt": "When the young man heard this, he went away",
+      "greek": "*ἀκούσας* δὲ ὁ νεανίσκος τὸν λόγον ἀπῆλθεν (Matt 19:22)",
+      "english": "When the young man heard this, he went away",
+      "ref": "ch. 10 practice 2a",
+      "target": "ἀκούσας",
+      "answer": "ptc-temporal",
+      "why": "Aorist active participle, nominative masculine singular, ἀκούω. An aorist participle before the main verb ἀπῆλθεν, perfective aspect: when he had heard, he left — temporal.",
+      "unofficial": true
+    },
+    {
+      "prompt": "he went away sorrowful",
+      "greek": "ἀπῆλθεν *λυπούμενος* (Matt 19:22)",
+      "english": "he went away sorrowful",
+      "ref": "ch. 10 practice 2b",
+      "target": "λυπούμενος",
+      "answer": "ptc-manner",
+      "why": "Present passive participle, nominative masculine singular, λυπέω. How did he go? Grieving — the way he went, not what made him go: manner. Compare χαίροντες, Acts 5:41.",
+      "unofficial": true
+    },
+    {
+      "prompt": "for he had great possessions",
+      "greek": "*ἦν* γὰρ *ἔχων* κτήματα πολλά (Matt 19:22)",
+      "english": "for he had great possessions",
+      "ref": "ch. 10 practice 2c",
+      "target": "ἦν … ἔχων",
+      "answer": "ptc-periph-imperfect",
+      "why": "ἔχων is present active participle, nominative masculine singular, ἔχω; with ἦν, the imperfect of εἰμί, it makes an imperfect periphrastic — “he was having”, he had. Only ἔχων is underlined, but it is the pair that makes the tense.",
+      "unofficial": true
+    },
+    {
+      "prompt": "And when he entered the temple",
+      "greek": "καὶ *ἐλθόντος* αὐτοῦ εἰς τὸ ἱερόν (Matt 21:23)",
+      "english": "And when he entered the temple",
+      "ref": "ch. 10 practice 3a",
+      "target": "ἐλθόντος",
+      "answer": "ptc-gen-absolute",
+      "why": "Aorist active participle, genitive masculine singular, ἔρχομαι, with its own genitive subject αὐτοῦ. Jesus is not the subject of the main verb — the chief priests are — so the background goes into the genitive: genitive absolute.",
+      "unofficial": true
+    },
+    {
+      "prompt": "the chief priests came to him as he was teaching",
+      "greek": "προσῆλθον αὐτῷ *διδάσκοντι* οἱ ἀρχιερεῖς (Matt 21:23)",
+      "english": "the chief priests came to him as he was teaching",
+      "ref": "ch. 10 practice 3b",
+      "target": "διδάσκοντι",
+      "answer": "ptc-temporal",
+      "why": "Present active participle, dative masculine singular, διδάσκω, agreeing with αὐτῷ. No article, so not attributive; it says when they came — while he was teaching. Temporal, imperfective aspect (compare παράγων, John 9:1).",
+      "unofficial": true
+    },
+    {
+      "prompt": "Simon Peter replied",
+      "greek": "*ἀποκριθεὶς* δὲ Σίμων Πέτρος εἶπεν (Matt 16:16)",
+      "english": "Simon Peter replied",
+      "ref": "ch. 10 practice 4",
+      "target": "ἀποκριθείς",
+      "answer": "ptc-pleonastic",
+      "why": "Aorist passive (deponent) participle, nominative masculine singular, ἀποκρίνομαι. “Answering, he said” — the answering is the saying, and most versions drop it: pleonastic.",
+      "unofficial": true
+    },
+    {
+      "prompt": "whether Elijah will come to save him",
+      "greek": "εἰ ἔρχεται Ἠλίας *σώσων* αὐτόν (Matt 27:49)",
+      "english": "whether Elijah will come to save him",
+      "ref": "ch. 10 practice 5",
+      "target": "σώσων",
+      "answer": "ptc-purpose",
+      "why": "Future active participle, nominative masculine singular, σῴζω. A future participle after a verb of motion (ἔρχεται) is the classic purpose participle — comes to save him. Compare προσκυνήσων, Acts 8:27.",
+      "unofficial": true
+    },
+    {
+      "prompt": "Go therefore and make disciples of all nations",
+      "greek": "*πορευθέντες* οὖν μαθητεύσατε πάντα τὰ ἔθνη (Matt 28:19)",
+      "english": "Go therefore and make disciples of all nations",
+      "ref": "ch. 10 practice 6a",
+      "target": "πορευθέντες",
+      "answer": "ptc-attendant",
+      "why": "Aorist passive (deponent) participle, nominative masculine plural, πορεύομαι. An aorist participle in front of an aorist imperative, μαθητεύσατε, takes on the command: “Go and make disciples” — attendant circumstance. “As you go” loses the order.",
+      "unofficial": true
+    },
+    {
+      "prompt": "make disciples of all nations, baptizing them",
+      "greek": "μαθητεύσατε πάντα τὰ ἔθνη, *βαπτίζοντες* αὐτούς (Matt 28:19)",
+      "english": "make disciples of all nations, baptizing them",
+      "ref": "ch. 10 practice 6b",
+      "target": "βαπτίζοντες",
+      "answer": "ptc-means",
+      "why": "Present active participle, nominative masculine plural, βαπτίζω. After the main verb, saying how disciples are made: by baptizing them — means. Arguable: many call it manner, and some attendant circumstance; the chart's “How? … add ‘by’” fits means best.",
+      "unofficial": true
+    },
+    {
+      "prompt": "teaching them to observe all that I have commanded you",
+      "greek": "*διδάσκοντες* αὐτοὺς τηρεῖν πάντα (Matt 28:20)",
+      "english": "teaching them to observe all that I have commanded you",
+      "ref": "ch. 10 practice 6c",
+      "target": "διδάσκοντες",
+      "answer": "ptc-means",
+      "why": "Present active participle, nominative masculine plural, διδάσκω. βαπτίζοντες's partner: the second way disciples are made — by teaching them. Means; arguable as manner, as with βαπτίζοντες.",
+      "unofficial": true
+    },
+    {
+      "prompt": "For what does it profit a man if he gains the whole world",
+      "greek": "τί γὰρ ὠφελεῖται ἄνθρωπος *κερδήσας* τὸν κόσμον ὅλον (Luke 9:25)",
+      "english": "For what does it profit a man if he gains the whole world",
+      "ref": "ch. 10 practice 7a",
+      "target": "κερδήσας",
+      "answer": "ptc-condition",
+      "why": "Aorist active participle, nominative masculine singular, κερδαίνω. The gaining is the “if” of the question: what does it profit, if he gains the world — conditional.",
+      "unofficial": true
+    },
+    {
+      "prompt": "and loses or forfeits himself",
+      "greek": "ἑαυτὸν δὲ *ἀπολέσας* ἢ ζημιωθείς (Luke 9:25)",
+      "english": "and loses or forfeits himself",
+      "ref": "ch. 10 practice 7b",
+      "target": "ἀπολέσας",
+      "answer": "ptc-condition",
+      "why": "Aorist active participle, nominative masculine singular, ἀπόλλυμι. The other half of the same “if”: if he gains the world but loses himself — conditional, like κερδήσας.",
+      "unofficial": true
+    },
+    {
+      "prompt": "since we know that our old self was crucified with him",
+      "greek": "τοῦτο *γινώσκοντες* ὅτι ὁ παλαιὸς ἡμῶν ἄνθρωπος συνεσταυρώθη (Rom 6:6)",
+      "english": "since we know that our old self was crucified with him",
+      "ref": "ch. 10 practice 8",
+      "target": "γινώσκοντες",
+      "answer": "ptc-cause",
+      "why": "Present active participle, nominative masculine plural, γινώσκω. It gives the grounds for the hope of 6:5 — since we know this. Causal. Arguable: many versions just say “knowing this” or “we know”, and some take it as attendant circumstance.",
+      "unofficial": true
+    },
+    {
+      "prompt": "the way that leads to destruction",
+      "greek": "ἡ ὁδὸς ἡ *ἀπάγουσα* εἰς τὴν ἀπώλειαν (Matt 7:13)",
+      "english": "the way that leads to destruction",
+      "ref": "ch. 10 practice 9",
+      "target": "ἀπάγουσα",
+      "answer": "ptc-attributive",
+      "why": "Present active participle, nominative feminine singular, ἀπάγω. ἡ ὁδὸς ἡ ἀπάγουσα — article, noun, article, participle: it agrees with ὁδός and says which way. Attributive.",
+      "unofficial": true
+    },
+    {
+      "prompt": "he was teaching in their synagogues, being glorified by all",
+      "greek": "αὐτὸς ἐδίδασκεν ἐν ταῖς συναγωγαῖς αὐτῶν *δοξαζόμενος* ὑπὸ πάντων (Luke 4:15)",
+      "english": "he was teaching in their synagogues, being glorified by all",
+      "ref": "ch. 10 practice 10",
+      "target": "δοξαζόμενος",
+      "answer": "ptc-result",
+      "why": "Present passive participle, nominative masculine singular, δοξάζω. After the main verb: his teaching won him praise from everyone — result, “and as a result was glorified by all”. Arguable: manner and attendant circumstance are also proposed.",
+      "unofficial": true
     }
   ],
   "world": {
-    "name": "One street, twenty-four stops",
-    "line": "Bathe, shout, fence, drive, sail, point, paint, answer, record, forecast, chime, develop, race, drill, broadcast, rewind, stargaze, hang, carve, stand in, cross, change trains, tune, ring.",
+    "name": "One street, twenty-eight stops",
+    "line": "Bathe, shout, fence, drive, sail, point, paint, answer, record, forecast, chime, develop, race, drill, broadcast, rewind, stargaze, hang, carve, label, ask, accompany, pedal, stand in, cross, change trains, tune, ring.",
     "why": "Twenty-four places on one street, walked in the order the book teaches them. You are not remembering a list of cases; you are remembering where you are standing. Every new chapter opens another door on the same street."
   }
 }
