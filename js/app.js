@@ -7,7 +7,7 @@
  * whole app at once and there is nothing to bundle.
  */
 
-const BUILD = 'v43 · 2026-11-24';
+const BUILD = 'v44 · 2026-12-05';
 
 // Chapters whose sets get the red flag on the cheat sheet. null means the
 // newest chapter — the one with the latest classDate — so a chapter added to
@@ -302,7 +302,7 @@ function parseRoute(hash) {
   return { name: name || 'map', arg: arg || null };
 }
 
-const VIEW_NAMES = new Set(['map', 'picture', 'learn', 'drill', 'spot', 'test', 'progress', 'card', 'tag', 'confusions']);
+const VIEW_NAMES = new Set(['map', 'picture', 'learn', 'drill', 'spot', 'test', 'progress', 'card', 'tag', 'confusions', 'recite']);
 
 function go(hash) {
   if (location.hash === hash) render();
@@ -679,6 +679,7 @@ function viewMap() {
       <div class="btnrow split">
         <button class="btn primary" data-action="goto" data-to="#/picture">See it all in one picture</button>
         <button class="btn" data-action="goto" data-to="#/drill">Drill</button>
+        <button class="btn" data-action="goto" data-to="#/recite">Recite the lists</button>
       </div>
     </section>
 
@@ -708,6 +709,7 @@ function viewMap() {
           )} ${esc(set.placeName || 'The picture')}</button>
           <button class="btn small" data-action="goto" data-to="#/learn/${esc(set.id)}">Read the cards</button>
           <button class="btn small" data-action="goto" data-to="#/drill/${esc(set.id)}">Drill this set</button>
+          <button class="btn small" data-action="goto" data-to="#/recite/${esc(set.id)}">Recite the list</button>
         </div>
       </section>`
       )
@@ -1660,6 +1662,177 @@ function viewPicture(arg) {
       .join('')}`;
 }
 
+/* ---------------- recite: list a whole chapter from memory ---------------- */
+
+/**
+ * The exam asks for whole lists — "name the uses of the aorist" — so this is
+ * free recall, not recognition. Pick a list, say or type every item you can,
+ * then check. Hints come in steps: none, the pegs (the acrostic words), then
+ * the pegs plus each name's first letter.
+ */
+const chapterOfSet = (set) => {
+  const c = DATA.cards.find((c) => c.set === set.id && (c.tags || []).some((t) => /^ch-\d+$/.test(t)));
+  return c ? Number(c.tags.find((t) => /^ch-\d+$/.test(t)).slice(3)) : null;
+};
+const reciteCards = (set) => DATA.cards.filter((c) => c.set === set.id && c.type !== 'rule' && c.tile);
+const RECITE_SKIP = new Set('of the a an and or as use uses pronoun particle conjunction adverb participle indicative pres impf fut aor perf plupf act mid pass subj opt impv ind nom gen dat acc modifies'.split(' '));
+const normR = (s) =>
+  String(s || '').normalize('NFD').replace(/[̀-ͯͅ]/g, '').replace(/ς/g, 'σ').toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+/** Ways to name a card: its short name; a single preposition by its Greek or a transliteration (ana, hupo). */
+function reciteKeys(c) {
+  if (/^prep-(?!adverbial|adjectival|substantival)/.test(c.id)) return [[normR(c.name)], [c.id.slice(5)]];
+  const all = normR(c.short.replace(/\(.*?\)/g, '')).split(' ').filter(Boolean);
+  const keep = all.filter((w) => !RECITE_SKIP.has(w));
+  return [keep.length ? keep : all];
+}
+const stemHit = (word, key) => {
+  if (key.length <= 3) return word === key;
+  const n = Math.min(5, key.length);
+  return word.slice(0, n) === key.slice(0, n) || (word.length >= 4 && key.startsWith(word));
+};
+/** Which cards the typed lines name. Each line counts for one card, the most specific one it fits. */
+function reciteCheck(cards, text) {
+  const got = new Set();
+  for (const line of String(text || '').split(/[\n,;·]+/)) {
+    const words = normR(line).split(' ').filter(Boolean);
+    if (!words.length) continue;
+    const fits = cards
+      .filter((c) => !got.has(c.id))
+      .flatMap((c) => reciteKeys(c).map((k) => ({ c, k })))
+      .filter(({ k }) => k.every((key) => words.some((w) => stemHit(w, key))))
+      .sort((a, b) => b.k.length - a.k.length);
+    if (fits[0]) got.add(fits[0].c.id);
+  }
+  return got;
+}
+
+// What is on screen for each list, kept outside `state` — it is a scratch pad.
+const reciteRun = {};
+const runOf = (id) => (reciteRun[id] ??= { mode: 'tap', shown: {}, marks: {}, typed: '', checked: null });
+
+function reciteSave(set, got) {
+  const n = reciteCards(set).length;
+  const r = (state.recite ??= {})[set.id] || { best: 0 };
+  state.recite[set.id] = { best: Math.max(r.best || 0, got), last: got, of: n, at: Date.now() };
+  save();
+}
+
+function hintFor(c, level, i) {
+  if (level === 0) return `${i + 1}. ?`;
+  if (level === 1) return `${esc(c.tile)}`;
+  return `${esc(c.tile)} — ${esc(c.short.replace(/\(.*?\)/g, '').trim()[0] || '')}…`;
+}
+
+function reciteBox(set) {
+  const cards = reciteCards(set);
+  const run = runOf(set.id);
+  const level = state.reciteLevel ?? 1;
+  const best = state.recite?.[set.id];
+  const groups = set.groups.map((g) => ({ g, cs: cards.filter((c) => c.group === g.id) })).filter((x) => x.cs.length);
+  const loose = cards.filter((c) => !set.groups.some((g) => g.id === c.group));
+  if (loose.length) groups.push({ g: { name: '' }, cs: loose });
+
+  const head = `
+    <div class="set-head"><h2>${dot(set.color)}${esc(set.name)}</h2>
+      <span class="muted" style="font-size:12px">${cards.length} to list${best ? ` · best ${best.best}/${best.of}` : ''}</span></div>
+    <p class="set-sub">${groups.map((x) => `${esc(x.g.name || 'Other')} (${x.cs.length})`).join(' · ')}</p>
+    ${level ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">${esc(set.masterMnemonic)}</div></div>` : ''}
+    <div class="chips" style="margin-top:10px">
+      <button class="chip ${run.mode === 'tap' ? 'on' : ''}" data-action="recite-mode" data-set="${esc(set.id)}" data-mode="tap">Say it, then tap</button>
+      <button class="chip ${run.mode === 'type' ? 'on' : ''}" data-action="recite-mode" data-set="${esc(set.id)}" data-mode="type">Type the list</button>
+    </div>`;
+
+  if (run.mode === 'type') {
+    const got = run.checked;
+    const body = got
+      ? `<div class="recite-score">${got.size} / ${cards.length}</div>
+         ${groups.map((x) => `${x.g.name ? `<div class="recite-group">${esc(x.g.name)}</div>` : ''}${x.cs
+           .map((c) => `<div class="recite-row ${got.has(c.id) ? 'ok' : 'miss'}"><span class="recite-mark">${got.has(c.id) ? '✓' : '✗'}</span>
+             <span><b>${esc(c.tile)}</b> — ${esc(c.short)}${got.has(c.id) ? '' : `<span class="recite-why">${esc(c.oneLine)}</span>`}</span></div>`)
+           .join('')}`).join('')}
+         <div class="btnrow"><button class="btn primary" data-action="recite-reset" data-set="${esc(set.id)}">Try again</button></div>`
+      : `<p class="muted" style="font-size:13px">One per line (or commas). Spelling can be rough; the names, not the pegs.</p>
+         <textarea class="recite-text" data-set="${esc(set.id)}" rows="${Math.min(12, cards.length + 1)}" placeholder="${esc(cards.slice(0, 2).map((c) => c.short).join('\n'))}\n…">${esc(run.typed)}</textarea>
+         ${level ? `<div class="recite-pegs">${cards.map((c, i) => `<span>${hintFor(c, level, i)}</span>`).join('')}</div>` : ''}
+         <div class="btnrow"><button class="btn primary" data-action="recite-check" data-set="${esc(set.id)}">Check</button></div>`;
+    return `<section class="card recite" style="--accent:${esc(set.color)}">${head}${body}</section>`;
+  }
+
+  const known = cards.filter((c) => run.marks[c.id] === 1).length;
+  const marked = cards.filter((c) => run.marks[c.id] != null).length;
+  let i = 0;
+  const slots = groups.map((x) => `${x.g.name ? `<div class="recite-group">${esc(x.g.name)}${level ? ` <span class="muted">— ${esc(x.g.key || '')}</span>` : ''}</div>` : ''}${x.cs
+    .map((c) => {
+      const k = i++, m = run.marks[c.id];
+      if (!run.shown[c.id]) return `<button class="recite-slot" data-action="recite-show" data-set="${esc(set.id)}" data-card="${esc(c.id)}">${hintFor(c, level, k)}<span class="muted">tap to check</span></button>`;
+      return `<div class="recite-row ${m === 1 ? 'ok' : m === 0 ? 'miss' : ''}"><span class="recite-mark">${m === 1 ? '✓' : m === 0 ? '✗' : esc(c.pic || '•')}</span>
+        <span><b>${esc(c.tile)}</b> — ${esc(c.short)}<span class="recite-why">${esc(c.oneLine)}</span>
+        ${m == null ? `<span class="btnrow" style="margin-top:6px"><button class="btn small good" data-action="recite-mark" data-set="${esc(set.id)}" data-card="${esc(c.id)}" data-ok="1">Knew it</button><button class="btn small bad" data-action="recite-mark" data-set="${esc(set.id)}" data-card="${esc(c.id)}" data-ok="0">Missed</button></span>` : ''}</span></div>`;
+    })
+    .join('')}`).join('');
+  return `<section class="card recite" style="--accent:${esc(set.color)}">${head}
+    <p class="muted" style="font-size:13px">Say each one out loud — name and what it does — then tap to check.</p>
+    ${slots}
+    <div class="recite-foot"><span>${known} / ${cards.length} known${marked < cards.length ? ` · ${cards.length - marked} left` : ''}</span>
+      <button class="btn small" data-action="recite-reset" data-set="${esc(set.id)}">Start over</button></div></section>`;
+}
+
+function reciteLevelChips() {
+  const level = state.reciteLevel ?? 1;
+  return `<div class="chips">${['No help', 'Pegs', 'Pegs + first letter']
+    .map((t, i) => `<button class="chip ${level === i ? 'on' : ''}" data-action="recite-level" data-level="${i}">${t}</button>`)
+    .join('')}</div>`;
+}
+
+function viewRecite(arg) {
+  const chapters = [...new Set(DATA.sets.map(chapterOfSet).filter((n) => n != null))].sort((a, b) => a - b);
+  const chNum = arg && /^ch-\d+$/.test(arg) ? Number(arg.slice(3)) : null;
+  const one = arg && !chNum ? setById(arg) : null;
+  if (chNum != null || one) {
+    const sets = one ? [one] : DATA.sets.filter((s) => chapterOfSet(s) === chNum);
+    const n = sets.reduce((k, s) => k + reciteCards(s).length, 0);
+    const idx = chapters.indexOf(chNum);
+    return `
+      <section class="card">
+        <h2>Recite ${one ? esc(one.name) : `chapter ${chNum}`}</h2>
+        <p class="muted" style="font-size:13px">${sets.length} list${sets.length > 1 ? 's' : ''}, ${n} items. Start with the pegs, then take the help away.</p>
+        ${reciteLevelChips()}
+        <div class="btnrow" style="margin-top:10px"><button class="btn small" data-action="goto" data-to="#/recite">All chapters</button>
+          ${chNum != null && chapters[idx + 1] != null ? `<button class="btn small" data-action="goto" data-to="#/recite/ch-${chapters[idx + 1]}">Next: ch. ${chapters[idx + 1]} →</button>` : ''}</div>
+      </section>
+      ${sets.map(reciteBox).join('')}`;
+  }
+  return `
+    <section class="card">
+      <h2>Recite</h2>
+      <p>The final asks you to <b>list</b> every concept in a chapter. This drills exactly that: say (or type) the whole list from memory, then check what you left out.</p>
+      <ol class="recite-how">
+        <li><b>Pegs</b> first: each list has a one-line hook — the first word of each item. Say the hook, then turn each word back into its name.</li>
+        <li>Then <b>no help</b>: just the count. Recite until you get them all twice in a row.</li>
+        <li>Say <b>what it does</b> too, in a few words — that is what earns the points.</li>
+      </ol>
+      ${reciteLevelChips()}
+    </section>
+    ${chapters
+      .map((n) => {
+        const sets = DATA.sets.filter((s) => chapterOfSet(s) === n);
+        return `<section class="card">
+          <div class="set-head"><h2>Chapter ${n}</h2>
+            <button class="btn small primary" data-action="goto" data-to="#/recite/ch-${n}">Recite all</button></div>
+          ${sets
+            .map((s) => {
+              const r = state.recite?.[s.id], k = reciteCards(s).length;
+              return `<button class="sheet-row recite-pick" data-action="goto" data-to="#/recite/${esc(s.id)}">
+                <span>${dot(s.color)}<b>${esc(s.name)}</b> <span class="muted">· ${k}</span></span>
+                <span class="${r && r.best === k ? 'recite-full' : 'muted'}">${r ? `best ${r.best}/${k}` : 'not tried'}</span></button>`;
+            })
+            .join('')}
+        </section>`;
+      })
+      .join('')}`;
+}
+
 /* ---------------- render ---------------- */
 
 const VIEWS = {
@@ -1668,13 +1841,14 @@ const VIEWS = {
   learn: viewLearn,
   card: viewCard,
   drill: viewDrill,
+  recite: viewRecite,
   spot: viewSpot,
   test: viewTest,
   progress: viewProgress,
   confusions: () => `<section class="card"><h2>Confusion pairs</h2>${DATA.confusions.map(confusionRow).join('')}</section>`
 };
 
-function render() {
+function render(opts = {}) {
   route = parseRoute(location.hash);
   if (!VIEW_NAMES.has(route.name)) route = { name: 'map', arg: null };
 
@@ -1709,7 +1883,7 @@ function render() {
   }
 
   document.title = route.name === 'map' ? 'Greek Cases — Mnemonics' : `Greek Cases — ${route.name}`;
-  window.scrollTo(0, 0);
+  if (!opts.keepScroll) window.scrollTo(0, 0);
 }
 
 /* ---------------- events ---------------- */
@@ -1732,6 +1906,29 @@ document.addEventListener('click', (e) => {
     current = null;
     flipped = false;
     return go(`#/${el.dataset.base}/${state.filter}`);
+  }
+
+  if (action === 'recite-level') {
+    state.reciteLevel = Number(el.dataset.level);
+    save();
+    return render({ keepScroll: true });
+  }
+  if (action && action.startsWith('recite-')) {
+    const set = setById(el.dataset.set);
+    const run = runOf(el.dataset.set);
+    if (action === 'recite-mode') run.mode = el.dataset.mode;
+    if (action === 'recite-show') run.shown[el.dataset.card] = true;
+    if (action === 'recite-mark') {
+      run.marks[el.dataset.card] = Number(el.dataset.ok);
+      const cards = reciteCards(set);
+      if (cards.every((c) => run.marks[c.id] != null)) reciteSave(set, cards.filter((c) => run.marks[c.id] === 1).length);
+    }
+    if (action === 'recite-check') {
+      run.checked = reciteCheck(reciteCards(set), run.typed);
+      reciteSave(set, run.checked.size);
+    }
+    if (action === 'recite-reset') Object.assign(run, { shown: {}, marks: {}, typed: '', checked: null });
+    return render({ keepScroll: true });
   }
 
   if (action === 'flip') {
@@ -1860,6 +2057,10 @@ document.addEventListener('click', (e) => {
     current = null;
     return render();
   }
+});
+
+document.addEventListener('input', (e) => {
+  if (e.target.classList?.contains('recite-text')) runOf(e.target.dataset.set).typed = e.target.value;
 });
 
 document.addEventListener('change', (e) => {

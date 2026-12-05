@@ -2,7 +2,7 @@
   "book": "Going Deeper with New Testament Greek",
   "chapter": "ch. 2–10 and 12 — the cases, the article, the adjective, the verb, its aspect and tense-forms, the participle, and the little words",
   "course": "Intermediate Greek (GREK 6003), Fall 2026",
-  "generated": "2026-11-24",
+  "generated": "2026-12-05",
   "notes": [
     "Every card carries a mnemonic hook, a plain one-line definition, a test you can actually run on a text, and real examples.",
     "eli5: the like-I'm-five line. It leads every card, above the pattern — plain words, a picture you can see, and no grammar terms at all.",
@@ -960,7 +960,7 @@
       "color": "#b84a4a",
       "classDate": "2026-09-22",
       "bigIdea": "Every pronoun stands in for a noun. The seven kinds differ only in what they add while standing in: who is talking, which one is pointed at, which one is linked back to, who is being asked about, somebody unnamed, the self, or each other.",
-      "masterMnemonic": "Me · This · Who · Who? · Anyone · Myself · Each other.",
+      "masterMnemonic": "Me · This · Who · Who? · Anyone · Myself · Each other — and αὐτός: Himself · Same.",
       "masterMnemonicWhy": "Seven English words, one per kind, in the chart’s own order: Personal, Demonstrative, Relative, Interrogative, Indefinite, Reflexive, Reciprocal. Say the English and you have named the kind. The one trap is the pair in the middle — τίς with its accent asks “who?”, τις without one means “anyone”.",
       "place": "🎭",
       "placeName": "The Theatre",
@@ -974,6 +974,15 @@
           "expand": "Personal · Demonstrative · Relative · Interrogative · Indefinite · Reflexive · Reciprocal",
           "spot": "🎭",
           "scene": "Seven understudies in the wings 🎭: one says “me” 🙋, one points 👉 at “this”, one holds a rope 🪢 back to “who” was just named, one raises a question mark ❓, one wears a mask 🎭 — “anyone” —, one stares in a mirror 🪞, and two shake hands 🤝 with each other."
+        },
+        {
+          "id": "pronoun-autos",
+          "name": "αὐτός’s two extra jobs",
+          "key": "Himself · Same",
+          "mnemonic": "Himself · Same — outside the article it intensifies, inside it means “same”.",
+          "expand": "Intensive (predicate position) · Identical (attributive position)",
+          "spot": "🪞",
+          "scene": "The understudy αὐτός has two side jobs 🪞: standing outside the doorway shouting “the Lord HIMSELF!”, and standing inside it holding up two identical masks — “the SAME”."
         }
       ]
     },
@@ -1117,18 +1126,27 @@
       "id": "particle",
       "name": "Particle",
       "verb": "Cries",
-      "does": "says yes, amen, look, woe",
-      "subtitle": "Little words that add force, or grab your attention.",
-      "eli5": "Tiny words you would shout. “Yes!” “Amen!” “Look!” “Oh!” They do not change what the sentence says; they change how loud it is.",
+      "does": "says no, maybe, and — yes, look",
+      "subtitle": "Five kinds of little words: they negate, set the mood, connect, add force, or grab attention.",
+      "eli5": "Tiny words that do a small job. “Not.” “-ever” (whoever). “On the one hand … on the other.” “Yes!” “Look!” They tweak how the sentence is said rather than what it is about.",
       "color": "#b0762a",
       "classDate": "2026-09-22",
-      "bigIdea": "A particle adds force or grabs attention, and leaves the grammar of the sentence alone. Intensifying particles say “yes, truly”; attention particles say “look!” and are really interjections.",
-      "masterMnemonic": "Yes! · Look!",
-      "masterMnemonicWhy": "Two kinds, two shouts. Yes! — intensification: ναί, ἀμήν, γέ. Look! — attention: ἰδού, οὐαί, ὦ.",
+      "bigIdea": "The chapter sorts particles into five classes: negation (οὐ with the indicative, μή with the other moods), mood (ἄν, ἐάν cue the subjunctive), connection (μέν … δέ, τε — they overlap with conjunctions), intensification (ναί, ἀμήν, γέ) and attention (ἰδού, οὐαί, ὦ — really interjections).",
+      "masterMnemonic": "No · Maybe · And — Yes! · Look!",
+      "masterMnemonicWhy": "Three quiet ones, then two shouts. No — negation (οὐ, μή). Maybe — mood (ἄν, ἐάν: the subjunctive’s “maybe”). And — connection (μέν … δέ, τε). Yes! — intensification (ναί, ἀμήν). Look! — attention (ἰδού, ὦ).",
       "place": "🔔",
       "placeName": "The Town Crier",
-      "scene": "The town crier rings his bell 🔔 and shouts. He adds nothing to the news — he only makes you hear it.",
+      "scene": "The town crier 🔔 first mutters three quiet words — “no”, “maybe”, “and” — then rings the bell and shouts the two loud ones: “Yes!” and “Look!”.",
       "groups": [
+        {
+          "id": "particle-quiet",
+          "name": "The three quiet ones",
+          "key": "No · Maybe · And",
+          "mnemonic": "No · Maybe · And — negate it, make it a maybe, tie it on.",
+          "expand": "Negation (οὐ, μή) · Mood (ἄν, ἐάν) · Connection (μέν … δέ, τε)",
+          "spot": "🤫",
+          "scene": "The crier mutters 🤫: a head-shake ✋ for “no”, a shrug 🤷 for “maybe”, and a knot 🪢 for “and”."
+        },
         {
           "id": "particle-kinds",
           "name": "The two shouts",
@@ -10366,6 +10384,94 @@
       ]
     },
     {
+      "id": "pron-intensive",
+      "set": "pronoun",
+      "group": "pronoun-autos",
+      "name": "Intensive αὐτός",
+      "pic": "📣",
+      "eli5": "αὐτός standing outside the article next to a noun means “himself / herself / itself”.",
+      "formula": {
+        "pattern": [
+          "αὐτός",
+          "ὁ noun"
+        ],
+        "filled": [
+          "himself",
+          "the Lord"
+        ]
+      },
+      "short": "Intensive (αὐτός)",
+      "gist": "himself, herself",
+      "tile": "Himself",
+      "oneLine": "αὐτός in the predicate position intensifies the noun: “X himself”.",
+      "mnemonic": "Himself · Same — Himself: intensive (αὐτός).",
+      "mnemonicWhy": "Outside the door, shouting 📣: αὐτὸς ὁ κύριος — “the Lord HIMSELF”. Predicate position = not between the article and the noun.",
+      "spotIt": "αὐτός with no article of its own, next to an articular noun (or an implied subject).",
+      "bookDef": "In the predicate position the third person personal pronoun (αὐτός, αὐτή, αὐτό) intensifies the noun to which it is linked … usually communicated with the addition of an intensive pronoun (“himself,” “herself,” …).",
+      "examples": [
+        {
+          "ref": "1 Thess 4:16",
+          "greek": "ὅτι *αὐτὸς* ὁ κύριος … καταβήσεται ἀπ᾽ οὐρανοῦ",
+          "english": "For the Lord *himself* will descend from heaven",
+          "note": "αὐτός outside ὁ κύριος: intensive."
+        },
+        {
+          "ref": "Heb 11:11",
+          "greek": "πίστει καὶ *αὐτὴ* Σάρρα … ἔλαβεν",
+          "english": "By faith even Sarah *herself* received ability to conceive",
+          "note": "Feminine αὐτή with Σάρρα."
+        }
+      ],
+      "tags": [
+        "pronoun",
+        "ch-12"
+      ]
+    },
+    {
+      "id": "pron-identical",
+      "set": "pronoun",
+      "group": "pronoun-autos",
+      "name": "Identical αὐτός",
+      "pic": "🎭",
+      "eli5": "αὐτός right after an article means “the same”.",
+      "formula": {
+        "pattern": [
+          "ὁ αὐτός",
+          "noun"
+        ],
+        "filled": [
+          "the same",
+          "mouth"
+        ]
+      },
+      "short": "Identical (αὐτός = same)",
+      "gist": "the same",
+      "tile": "Same",
+      "oneLine": "αὐτός in the attributive position means “same”.",
+      "mnemonic": "Himself · Same — Same: identical (αὐτός = same).",
+      "mnemonicWhy": "Inside the door, holding two identical masks 🎭: ὁ αὐτός = “the same”. Article right before αὐτός = attributive position.",
+      "spotIt": "Article + αὐτός (+ noun): τοῦ αὐτοῦ στόματος.",
+      "bookDef": "The third person personal pronoun (αὐτός, αὐτή, αὐτό) is used in the attributive position to communicate an identical relationship. It is usually translated as “same” in English.",
+      "examples": [
+        {
+          "ref": "Jas 3:10",
+          "greek": "ἐκ τοῦ *αὐτοῦ* στόματος ἐξέρχεται εὐλογία καὶ κατάρα",
+          "english": "Out of the *same* mouth come praise and cursing",
+          "note": "τοῦ αὐτοῦ στόματος: article + αὐτός."
+        },
+        {
+          "ref": "1 Pet 4:1",
+          "greek": "ὑμεῖς τὴν *αὐτὴν* ἔννοιαν ὁπλίσασθε",
+          "english": "arm yourselves also with the *same* understanding",
+          "note": "τὴν αὐτὴν ἔννοιαν."
+        }
+      ],
+      "tags": [
+        "pronoun",
+        "ch-12"
+      ]
+    },
+    {
       "id": "prep-adverbial",
       "set": "preposition",
       "group": "prep-function",
@@ -12488,6 +12594,171 @@
       "watchOut": "Not the same as an adverb modifying an adjective (χαλεποὶ λίαν). There the adjective is already there and the adverb turns it up; here there is no adjective, and the adverb is doing its job."
     },
     {
+      "id": "particle-negation",
+      "set": "particle",
+      "group": "particle-quiet",
+      "name": "Particle of Negation",
+      "pic": "✋",
+      "eli5": "Words that say “not”. οὐ for facts (indicative); μή for everything else.",
+      "formula": {
+        "pattern": [
+          "οὐ, οὐκ, οὐχ, οὐχί / μή, μήποτε",
+          "…"
+        ],
+        "filled": [
+          "negation",
+          ""
+        ]
+      },
+      "short": "Negation",
+      "gist": "οὐ, οὐκ, οὐχ, οὐχί, μή, μήποτε",
+      "tile": "No",
+      "oneLine": "A particle that negates a verb or other unit — οὐ with the indicative, μή with the other moods.",
+      "mnemonic": "No · Maybe · And — Yes! · Look! — No: negation.",
+      "mnemonicWhy": "Shake your head ✋. οὐ / οὐκ / οὐχ is the fact-denier (indicative); μή is the “don’t” for commands, wishes, subjunctives, participles and infinitives.",
+      "spotIt": "Is the verb indicative? Expect οὐ. Imperative, subjunctive, participle or infinitive? Expect μή.",
+      "bookDef": "These particles, which could also be classified as adverbs, function to negate a verb or some other discourse unit. There are particles of negation for the indicative mood (e.g., οὐ, οὐκ, οὐχ, οὐχί) and for the non-indicative moods (e.g., μή, μήποτε [“never”]).",
+      "examples": [
+        {
+          "ref": "Matt 7:1",
+          "greek": "*μὴ* κρίνετε, ἵνα *μὴ* κριθῆτε",
+          "english": "Do *not* judge, so that you *won’t* be judged",
+          "note": "Imperative and subjunctive: μή both times."
+        },
+        {
+          "ref": "Jude 9",
+          "greek": "*οὐκ* ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας",
+          "english": "he did *not* presume to pronounce a blasphemous judgment (ESV)",
+          "note": "Indicative ἐτόλμησεν: οὐκ."
+        }
+      ],
+      "tags": [
+        "particle",
+        "ch-12"
+      ],
+      "kindsLabel": "The chapter’s words",
+      "kinds": [
+        {
+          "name": "οὐ, οὐκ, οὐχ, οὐχί",
+          "note": "indicative"
+        },
+        {
+          "name": "μή, μήποτε",
+          "note": "other moods"
+        }
+      ]
+    },
+    {
+      "id": "particle-mood",
+      "set": "particle",
+      "group": "particle-quiet",
+      "name": "Particle of Mood",
+      "pic": "🤷",
+      "eli5": "ἄν and ἐάν: little flags that say “subjunctive here — a maybe, not a fact”. Usually not translated.",
+      "formula": {
+        "pattern": [
+          "ἄν / ἐάν",
+          "…"
+        ],
+        "filled": [
+          "mood",
+          ""
+        ]
+      },
+      "short": "Mood",
+      "gist": "ἄν, ἐάν",
+      "tile": "Maybe",
+      "oneLine": "ἄν and ἐάν signal the subjunctive mood; often left untranslated.",
+      "mnemonic": "No · Maybe · And — Yes! · Look! — Maybe: mood.",
+      "mnemonicWhy": "A shrug 🤷: the subjunctive is the mood of maybe, and ἄν / ἐάν are its flags. ὃς ἄν = whoever, ὅσα ἐάν = whatever.",
+      "spotIt": "ἄν or ἐάν beside a subjunctive verb, often turning a relative into “-ever”.",
+      "bookDef": "The particles ἄν and ἐάν function alongside orthographic (spelling) changes in the verb and specific subordinate conjunctions to cue the reader that the statement is made in the subjunctive mood. Such particles often are untranslated in English.",
+      "examples": [
+        {
+          "ref": "Matt 7:12",
+          "greek": "πάντα οὖν ὅσα *ἐὰν* θέλητε",
+          "english": "Therefore, whatever you want",
+          "note": "ἐάν + subjunctive θέλητε: “whatever”."
+        },
+        {
+          "ref": "2 Cor 11:21",
+          "greek": "ἐν ᾧ δ᾽ *ἄν* τις τολμᾷ",
+          "english": "But in whatever anyone dares to boast",
+          "note": "ἄν with the subjunctive τολμᾷ."
+        }
+      ],
+      "tags": [
+        "particle",
+        "ch-12"
+      ],
+      "kindsLabel": "The chapter’s words",
+      "kinds": [
+        {
+          "name": "ἄν",
+          "note": ""
+        },
+        {
+          "name": "ἐάν",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "particle-connection",
+      "set": "particle",
+      "group": "particle-quiet",
+      "name": "Particle of Connection",
+      "pic": "🪢",
+      "eli5": "Little stitching words: μέν … δέ (“on the one hand … on the other”), τε … τε. They overlap with conjunctions.",
+      "formula": {
+        "pattern": [
+          "μέν … δέ / τε",
+          "…"
+        ],
+        "filled": [
+          "connection",
+          ""
+        ]
+      },
+      "short": "Connection",
+      "gist": "μέν … δέ, τε",
+      "tile": "And",
+      "oneLine": "Particles that stitch words, phrases and clauses together — μέν … δέ, τε.",
+      "mnemonic": "No · Maybe · And — Yes! · Look! — And: connection.",
+      "mnemonicWhy": "Tie a knot 🪢. μέν … δέ sets two things side by side (contrast or development); τε (mostly in Acts) links parallel units, τε … τε “not only … but also”.",
+      "spotIt": "μέν early in a clause, waiting for a δέ? Or a postpositive τε joining parallel items?",
+      "bookDef": "Some particles help stitch together words, phrases, and clauses. Such particles can also be classified as conjunctions.",
+      "examples": [
+        {
+          "ref": "Mark 12:5",
+          "greek": "οὓς *μὲν* δέροντες, οὓς *δὲ* ἀποκτέννοντες",
+          "english": "some they beat, and others they killed",
+          "note": "μέν … δέ: contrast between the two groups."
+        },
+        {
+          "ref": "Acts 9:15",
+          "greek": "ἐνώπιον ἐθνῶν *τε* καὶ βασιλέων υἱῶν *τε* Ἰσραήλ",
+          "english": "to Gentiles, kings, and the Israelites",
+          "note": "τε stitches the parallel list."
+        }
+      ],
+      "tags": [
+        "particle",
+        "ch-12"
+      ],
+      "kindsLabel": "The chapter’s words",
+      "kinds": [
+        {
+          "name": "μέν … δέ",
+          "note": "on the one hand … on the other"
+        },
+        {
+          "name": "τε",
+          "note": "and"
+        }
+      ]
+    },
+    {
       "id": "particle-intensification",
       "set": "particle",
       "group": "particle-kinds",
@@ -12508,7 +12779,7 @@
       "gist": "yes! amen! even",
       "tile": "Yes",
       "oneLine": "A particle that intensifies the statement.",
-      "mnemonic": "Yes · Look — Yes: intensification.",
+      "mnemonic": "No · Maybe · And — Yes! · Look! — Yes: intensification.",
       "mnemonicWhy": "Turn the volume up 🙌. ναί is “yes”; ἀμήν is the Hebrew “truly, so be it”; γέ is “even, indeed”.",
       "spotIt": "Can you take the word out and the sentence still says the same thing, only less forcefully? And is it ναί, ἀμήν or γέ?",
       "bookDef": "Some Greek particles serve to express an intensification of the statement. This class of particles includes ἀμήν [“amen”], γέ [“even”], and ναί [“yes!”].",
@@ -12567,7 +12838,7 @@
       "gist": "look! woe! O!",
       "tile": "Look",
       "oneLine": "A particle that draws the reader’s attention — an interjection.",
-      "mnemonic": "Yes · Look — Look: attention.",
+      "mnemonic": "No · Maybe · And — Yes! · Look! — Look: attention.",
       "mnemonicWhy": "Turn your head 👀. ἰδού “look!” (the old “behold”), οὐαί “woe!”, ὦ “O!” — which is why a vocative so often follows it.",
       "spotIt": "Is it ἰδού, οὐαί or ὦ, standing outside the grammar of the sentence and making you look?",
       "bookDef": "Some Greek particles draw the reader’s attention and could also be classified as interjections, such as ἰδού (“look!”), οὐαί (“woe!”), and ὦ (“O!”).",
@@ -14552,6 +14823,206 @@
       "target": "δοξαζόμενος",
       "answer": "ptc-result",
       "why": "Present passive participle, nominative masculine singular, δοξάζω. After the main verb: his teaching won him praise from everyone — result, “and as a result was glorified by all”. Arguable: manner and attendant circumstance are also proposed.",
+      "unofficial": true
+    },
+    {
+      "prompt": "seeing that he had answered them well, he asked him, “Which commandment is the most important of all?”",
+      "greek": "ἰδὼν ὅτι *καλῶς* ἀπεκρίθη αὐτοῖς ἐπηρώτησεν αὐτόν, Ποία ἐστὶν ἐντολὴ πρώτη πάντων; (Mark 12:28)",
+      "english": "seeing that he had answered them well, he asked him, “Which commandment is the most important of all?”",
+      "ref": "ch. 12 practice 4a",
+      "target": "καλῶς",
+      "answer": "adv-manner",
+      "why": "Adverb of manner. -ως adverb modifying ἀπεκρίθη: HOW did he answer? well.",
+      "unofficial": true
+    },
+    {
+      "prompt": "seeing that he had answered them well, he asked him, “Which commandment is the most important of all?”",
+      "greek": "ἰδὼν ὅτι καλῶς ἀπεκρίθη αὐτοῖς ἐπηρώτησεν *αὐτόν*, Ποία ἐστὶν ἐντολὴ πρώτη πάντων; (Mark 12:28)",
+      "english": "seeing that he had answered them well, he asked him, “Which commandment is the most important of all?”",
+      "ref": "ch. 12 practice 4b",
+      "target": "αὐτόν",
+      "answer": "pron-personal",
+      "why": "Personal pronoun. Third-person personal pronoun, accusative: direct object “him”.",
+      "unofficial": true
+    },
+    {
+      "prompt": "and they began discussing with one another that they had no bread",
+      "greek": "καὶ διελογίζοντο *πρὸς* ἀλλήλους ὅτι Ἄρτους οὐκ ἔχουσιν (Mark 8:16)",
+      "english": "and they began discussing with one another that they had no bread",
+      "ref": "ch. 12 practice 5a",
+      "target": "πρὸς",
+      "answer": "prep-adverbial",
+      "why": "Adverbial prepositional phrase. πρός + accusative “with / to”: πρὸς ἀλλήλους says with whom they discussed — modifies the verb.",
+      "unofficial": true
+    },
+    {
+      "prompt": "and they began discussing with one another that they had no bread",
+      "greek": "καὶ διελογίζοντο πρὸς *ἀλλήλους* ὅτι Ἄρτους οὐκ ἔχουσιν (Mark 8:16)",
+      "english": "and they began discussing with one another that they had no bread",
+      "ref": "ch. 12 practice 5b",
+      "target": "ἀλλήλους",
+      "answer": "pron-reciprocal",
+      "why": "Reciprocal pronoun. ἀλλήλων: “one another” — plural, never nominative.",
+      "unofficial": true
+    },
+    {
+      "prompt": "and they began discussing with one another that they had no bread",
+      "greek": "καὶ διελογίζοντο πρὸς ἀλλήλους ὅτι Ἄρτους *οὐκ* ἔχουσιν (Mark 8:16)",
+      "english": "and they began discussing with one another that they had no bread",
+      "ref": "ch. 12 practice 5c",
+      "target": "οὐκ",
+      "answer": "particle-negation",
+      "why": "Particle of negation. οὐκ negates the indicative ἔχουσιν.",
+      "unofficial": true
+    },
+    {
+      "prompt": "for it is God who works in you, both to will and to work for his good pleasure",
+      "greek": "θεὸς γάρ ἐστιν ὁ ἐνεργῶν ἐν *ὑμῖν* καὶ τὸ θέλειν καὶ τὸ ἐνεργεῖν ὑπὲρ τῆς εὐδοκίας (Phil 2:13)",
+      "english": "for it is God who works in you, both to will and to work for his good pleasure",
+      "ref": "ch. 12 practice 6a",
+      "target": "ὑμῖν",
+      "answer": "pron-personal",
+      "why": "Personal pronoun. Personal pronoun, dative plural, object of ἐν: “in you”.",
+      "unofficial": true
+    },
+    {
+      "prompt": "for it is God who works in you, both to will and to work for his good pleasure",
+      "greek": "θεὸς γάρ ἐστιν ὁ ἐνεργῶν ἐν ὑμῖν καὶ τὸ θέλειν καὶ τὸ ἐνεργεῖν *ὑπὲρ* τῆς εὐδοκίας (Phil 2:13)",
+      "english": "for it is God who works in you, both to will and to work for his good pleasure",
+      "ref": "ch. 12 practice 6b",
+      "target": "ὑπὲρ",
+      "answer": "prep-adverbial",
+      "why": "Adverbial prepositional phrase. ὑπέρ + genitive “for (the sake of)”: says WHY God works — modifies the verbs.",
+      "unofficial": true
+    },
+    {
+      "prompt": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "greek": "*ὃς* δ᾽ ἂν τηρῇ αὐτοῦ τὸν λόγον, ἀληθῶς ἐν τούτῳ ἡ ἀγάπη τοῦ θεοῦ τετελείωται (1 John 2:5)",
+      "english": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "ref": "ch. 12 practice 7a",
+      "target": "ὃς",
+      "answer": "pron-relative",
+      "why": "Relative pronoun. ὅς + ἄν + subjunctive = “whoever” — a relative with no antecedent.",
+      "unofficial": true
+    },
+    {
+      "prompt": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "greek": "ὃς *δ᾽* ἂν τηρῇ αὐτοῦ τὸν λόγον, ἀληθῶς ἐν τούτῳ ἡ ἀγάπη τοῦ θεοῦ τετελείωται (1 John 2:5)",
+      "english": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "ref": "ch. 12 practice 7b",
+      "target": "δ᾽",
+      "answer": "conj-adversative",
+      "why": "Adversative conjunction. δέ (elided δ᾽), postpositive: “but” — contrasts with the liar of v. 4.",
+      "unofficial": true
+    },
+    {
+      "prompt": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "greek": "ὃς δ᾽ *ἂν* τηρῇ αὐτοῦ τὸν λόγον, ἀληθῶς ἐν τούτῳ ἡ ἀγάπη τοῦ θεοῦ τετελείωται (1 John 2:5)",
+      "english": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "ref": "ch. 12 practice 7c",
+      "target": "ἂν",
+      "answer": "particle-mood",
+      "why": "Particle of mood. ἄν cues the subjunctive τηρῇ and makes ὅς indefinite (“whoever”); not translated on its own.",
+      "unofficial": true
+    },
+    {
+      "prompt": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "greek": "ὃς δ᾽ ἂν τηρῇ αὐτοῦ τὸν λόγον, ἀληθῶς *ἐν* τούτῳ ἡ ἀγάπη τοῦ θεοῦ τετελείωται (1 John 2:5)",
+      "english": "but whoever keeps his word, in him truly the love of God has been perfected",
+      "ref": "ch. 12 practice 7d",
+      "target": "ἐν",
+      "answer": "prep-adverbial",
+      "why": "Adverbial prepositional phrase. ἐν + dative: ἐν τούτῳ “in him” — where God’s love is perfected; modifies τετελείωται.",
+      "unofficial": true
+    },
+    {
+      "prompt": "do not be afraid, but go on speaking and do not be silent",
+      "greek": "*μὴ* φοβοῦ, ἀλλὰ λάλει καὶ μὴ σιωπήσῃς (Acts 18:9)",
+      "english": "do not be afraid, but go on speaking and do not be silent",
+      "ref": "ch. 12 practice 8a",
+      "target": "μὴ",
+      "answer": "particle-negation",
+      "why": "Particle of negation. μή negates the imperative φοβοῦ (non-indicative → μή).",
+      "unofficial": true
+    },
+    {
+      "prompt": "do not be afraid, but go on speaking and do not be silent",
+      "greek": "μὴ φοβοῦ, *ἀλλὰ* λάλει καὶ μὴ σιωπήσῃς (Acts 18:9)",
+      "english": "do not be afraid, but go on speaking and do not be silent",
+      "ref": "ch. 12 practice 8b",
+      "target": "ἀλλὰ",
+      "answer": "conj-adversative",
+      "why": "Adversative conjunction. ἀλλά “but”: strong contrast — not fear, but speech.",
+      "unofficial": true
+    },
+    {
+      "prompt": "do not be afraid, but go on speaking and do not be silent",
+      "greek": "μὴ φοβοῦ, ἀλλὰ λάλει *καὶ* μὴ σιωπήσῃς (Acts 18:9)",
+      "english": "do not be afraid, but go on speaking and do not be silent",
+      "ref": "ch. 12 practice 8c",
+      "target": "καὶ",
+      "answer": "conj-copulative",
+      "why": "Copulative conjunction. καί “and”: joins two commands.",
+      "unofficial": true
+    },
+    {
+      "prompt": "do not be afraid, but go on speaking and do not be silent",
+      "greek": "μὴ φοβοῦ, ἀλλὰ λάλει καὶ *μὴ* σιωπήσῃς (Acts 18:9)",
+      "english": "do not be afraid, but go on speaking and do not be silent",
+      "ref": "ch. 12 practice 8d",
+      "target": "μὴ",
+      "answer": "particle-negation",
+      "why": "Particle of negation. μή + aorist subjunctive = a prohibition: “do not be silent”.",
+      "unofficial": true
+    },
+    {
+      "prompt": "and when Jesus finished these sayings",
+      "greek": "καὶ ἐγένετο *ὅτε* ἐτέλεσεν ὁ Ἰησοῦς τοὺς λόγους τούτους (Matt 7:28)",
+      "english": "and when Jesus finished these sayings",
+      "ref": "ch. 12 practice 9a",
+      "target": "ὅτε",
+      "answer": "conj-temporal",
+      "why": "Temporal conjunction. ὅτε “when”: starts a time clause.",
+      "unofficial": true
+    },
+    {
+      "prompt": "and when Jesus finished these sayings",
+      "greek": "καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς τοὺς λόγους *τούτους* (Matt 7:28)",
+      "english": "and when Jesus finished these sayings",
+      "ref": "ch. 12 practice 9b",
+      "target": "τούτους",
+      "answer": "pron-demonstrative",
+      "why": "Near demonstrative pronoun. οὗτος “these”, used as an adjective in predicate position (τοὺς λόγους τούτους).",
+      "unofficial": true
+    },
+    {
+      "prompt": "behold, the virgin shall conceive and bear a son",
+      "greek": "*ἰδοὺ* ἡ παρθένος ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν (Matt 1:23)",
+      "english": "behold, the virgin shall conceive and bear a son",
+      "ref": "ch. 12 practice 10a",
+      "target": "ἰδοὺ",
+      "answer": "particle-attention",
+      "why": "Particle of attention. ἰδού “look! behold!”: grabs attention; outside the grammar of the sentence.",
+      "unofficial": true
+    },
+    {
+      "prompt": "behold, the virgin shall conceive and bear a son",
+      "greek": "ἰδοὺ ἡ παρθένος *ἐν* γαστρὶ ἕξει καὶ τέξεται υἱόν (Matt 1:23)",
+      "english": "behold, the virgin shall conceive and bear a son",
+      "ref": "ch. 12 practice 10b",
+      "target": "ἐν",
+      "answer": "prep-adverbial",
+      "why": "Adverbial prepositional phrase. ἐν + dative: ἐν γαστρὶ ἕξει “will have in the womb” = conceive; tells where — modifies the verb.",
+      "unofficial": true
+    },
+    {
+      "prompt": "behold, the virgin shall conceive and bear a son",
+      "greek": "ἰδοὺ ἡ παρθένος ἐν γαστρὶ ἕξει *καὶ* τέξεται υἱόν (Matt 1:23)",
+      "english": "behold, the virgin shall conceive and bear a son",
+      "ref": "ch. 12 practice 10c",
+      "target": "καὶ",
+      "answer": "conj-copulative",
+      "why": "Copulative conjunction. καί “and”: joins ἕξει and τέξεται.",
       "unofficial": true
     }
   ],
