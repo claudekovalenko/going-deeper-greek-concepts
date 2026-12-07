@@ -1750,3 +1750,6 @@ code {
 
 .recite-how { padding-left: 20px; font-size: 14px; }
 .recite-how li { margin: 4px 0; }
+
+.recite-scene { margin: 2px 0 8px; font-size: 14px; line-height: 1.45; color: var(--muted, #666); }
+.recite-due h2 { margin: 0; }

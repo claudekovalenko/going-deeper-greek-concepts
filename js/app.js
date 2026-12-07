@@ -7,7 +7,7 @@
  * whole app at once and there is nothing to bundle.
  */
 
-const BUILD = 'v44 · 2026-12-05';
+const BUILD = 'v45 · 2026-12-07';
 
 // Chapters whose sets get the red flag on the cheat sheet. null means the
 // newest chapter — the one with the latest classDate — so a chapter added to
@@ -1711,15 +1711,35 @@ function reciteCheck(cards, text) {
 const reciteRun = {};
 const runOf = (id) => (reciteRun[id] ??= { mode: 'tap', shown: {}, marks: {}, typed: '', checked: null });
 
+// Spaced review: a perfect run moves a list up a box and pushes it further out;
+// any miss sends it back to box 0, due again today until you get it right.
+const RECITE_DAYS = [0, 1, 2, 4, 7, 14];
+const DAY = 864e5;
+const dayStart = (t = Date.now()) => { const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); };
 function reciteSave(set, got) {
   const n = reciteCards(set).length;
-  const r = (state.recite ??= {})[set.id] || { best: 0 };
-  state.recite[set.id] = { best: Math.max(r.best || 0, got), last: got, of: n, at: Date.now() };
+  const r = (state.recite ??= {})[set.id] || { best: 0, box: 0 };
+  // Only the first run of a day can move a list up; any miss sends it back to box 0.
+  // A perfect run with help on keeps it at box 1 (tomorrow): it is not known until you can do it unaided.
+  const ranToday = r.at && dayStart(r.at) === dayStart();
+  let box = r.box || 0;
+  if (got < n) box = 0;
+  else if (!ranToday) box = Math.min(box + 1, RECITE_DAYS.length - 1);
+  if ((state.reciteLevel ?? 1) !== 0) box = Math.min(box, 1);
+  state.recite[set.id] = { best: Math.max(r.best || 0, got), last: got, of: n, at: Date.now(), box, due: dayStart() + RECITE_DAYS[box] * DAY };
   save();
 }
+/** Lists due today: never tried in a chapter you have started, or whose review date has come. */
+function reciteDue() {
+  const now = Date.now(), R = state.recite || {};
+  return DATA.sets.filter((s) => reciteCards(s).length && R[s.id] && (R[s.id].due == null ? R[s.id].last < R[s.id].of : R[s.id].due <= now))
+    .sort((a, b) => (R[a.id].last / R[a.id].of) - (R[b.id].last / R[b.id].of));
+}
+const reciteNew = () => DATA.sets.filter((s) => reciteCards(s).length && !(state.recite || {})[s.id]);
 
 function hintFor(c, level, i) {
   if (level === 0) return `${i + 1}. ?`;
+  if (level === 3) return `${esc(c.pic || '•')} ?`;
   if (level === 1) return `${esc(c.tile)}`;
   return `${esc(c.tile)} — ${esc(c.short.replace(/\(.*?\)/g, '').trim()[0] || '')}…`;
 }
@@ -1737,7 +1757,8 @@ function reciteBox(set) {
     <div class="set-head"><h2>${dot(set.color)}${esc(set.name)}</h2>
       <span class="muted" style="font-size:12px">${cards.length} to list${best ? ` · best ${best.best}/${best.of}` : ''}</span></div>
     <p class="set-sub">${groups.map((x) => `${esc(x.g.name || 'Other')} (${x.cs.length})`).join(' · ')}</p>
-    ${level ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">${esc(set.masterMnemonic)}</div></div>` : ''}
+    ${level === 3 ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">${esc(set.place || '')} ${esc(set.placeName || '')}</div><div class="hook-why">${esc(set.scene || '')}</div></div>`
+      : level ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">${esc(set.masterMnemonic)}</div></div>` : ''}
     <div class="chips" style="margin-top:10px">
       <button class="chip ${run.mode === 'tap' ? 'on' : ''}" data-action="recite-mode" data-set="${esc(set.id)}" data-mode="tap">Say it, then tap</button>
       <button class="chip ${run.mode === 'type' ? 'on' : ''}" data-action="recite-mode" data-set="${esc(set.id)}" data-mode="type">Type the list</button>
@@ -1754,6 +1775,7 @@ function reciteBox(set) {
          <div class="btnrow"><button class="btn primary" data-action="recite-reset" data-set="${esc(set.id)}">Try again</button></div>`
       : `<p class="muted" style="font-size:13px">One per line (or commas). Spelling can be rough; the names, not the pegs.</p>
          <textarea class="recite-text" data-set="${esc(set.id)}" rows="${Math.min(12, cards.length + 1)}" placeholder="${esc(cards.slice(0, 2).map((c) => c.short).join('\n'))}\n…">${esc(run.typed)}</textarea>
+         ${level === 3 ? groups.map((x) => x.g.scene ? `<p class="recite-scene">${esc(x.g.spot || '')} ${esc(x.g.scene)}</p>` : '').join('') : ''}
          ${level ? `<div class="recite-pegs">${cards.map((c, i) => `<span>${hintFor(c, level, i)}</span>`).join('')}</div>` : ''}
          <div class="btnrow"><button class="btn primary" data-action="recite-check" data-set="${esc(set.id)}">Check</button></div>`;
     return `<section class="card recite" style="--accent:${esc(set.color)}">${head}${body}</section>`;
@@ -1762,7 +1784,7 @@ function reciteBox(set) {
   const known = cards.filter((c) => run.marks[c.id] === 1).length;
   const marked = cards.filter((c) => run.marks[c.id] != null).length;
   let i = 0;
-  const slots = groups.map((x) => `${x.g.name ? `<div class="recite-group">${esc(x.g.name)}${level ? ` <span class="muted">— ${esc(x.g.key || '')}</span>` : ''}</div>` : ''}${x.cs
+  const slots = groups.map((x) => `${x.g.name ? `<div class="recite-group">${level === 3 ? esc(x.g.spot || '') : esc(x.g.name)}${level === 1 || level === 2 ? ` <span class="muted">— ${esc(x.g.key || '')}</span>` : ''}</div>${level === 3 && x.g.scene ? `<p class="recite-scene">${esc(x.g.scene)}</p>` : ''}` : ''}${x.cs
     .map((c) => {
       const k = i++, m = run.marks[c.id];
       if (!run.shown[c.id]) return `<button class="recite-slot" data-action="recite-show" data-set="${esc(set.id)}" data-card="${esc(c.id)}">${hintFor(c, level, k)}<span class="muted">tap to check</span></button>`;
@@ -1780,12 +1802,28 @@ function reciteBox(set) {
 
 function reciteLevelChips() {
   const level = state.reciteLevel ?? 1;
-  return `<div class="chips">${['No help', 'Pegs', 'Pegs + first letter']
-    .map((t, i) => `<button class="chip ${level === i ? 'on' : ''}" data-action="recite-level" data-level="${i}">${t}</button>`)
+  // Ordered from most help to none: fade the help as you go.
+  return `<div class="chips">${[[2, 'Pegs + first letter'], [1, 'Pegs'], [3, 'Picture'], [0, 'No help']]
+    .map(([i, t]) => `<button class="chip ${level === i ? 'on' : ''}" data-action="recite-level" data-level="${i}">${t}</button>`)
     .join('')}</div>`;
 }
 
+function reciteDueCard() {
+  const due = reciteDue(), fresh = reciteNew(), R = state.recite || {};
+  const known = DATA.sets.filter((s) => R[s.id] && (R[s.id].box || 0) >= 2).length, total = DATA.sets.filter((s) => reciteCards(s).length).length;
+  const row = (s, note) => `<button class="sheet-row recite-pick" data-action="goto" data-to="#/recite/${esc(s.id)}?due">
+      <span>${dot(s.color)}<b>${esc(s.name)}</b> <span class="muted">· ch. ${chapterOfSet(s) ?? '?'}</span></span><span class="muted">${note}</span></button>`;
+  return `<section class="card recite-due">
+    <div class="set-head"><h2>Due today</h2><span class="muted" style="font-size:12px">${known} / ${total} lists known</span></div>
+    ${due.length ? due.map((s) => row(s, `last ${R[s.id].last}/${R[s.id].of}`)).join('')
+      : `<p class="muted" style="font-size:14px">${Object.keys(R).length ? 'Nothing due — every list you have tried is on schedule. Add a new one:' : 'Start with any list below; it comes back here when it is due.'}</p>`}
+    ${!due.length && fresh.length ? fresh.slice(0, 3).map((s) => row(s, 'new')).join('') : ''}
+  </section>`;
+}
+
 function viewRecite(arg) {
+  const fromDue = /\?due$/.test(arg || '');
+  if (fromDue) arg = arg.replace(/\?due$/, '');
   const chapters = [...new Set(DATA.sets.map(chapterOfSet).filter((n) => n != null))].sort((a, b) => a - b);
   const chNum = arg && /^ch-\d+$/.test(arg) ? Number(arg.slice(3)) : null;
   const one = arg && !chNum ? setById(arg) : null;
@@ -1798,10 +1836,11 @@ function viewRecite(arg) {
         <h2>Recite ${one ? esc(one.name) : `chapter ${chNum}`}</h2>
         <p class="muted" style="font-size:13px">${sets.length} list${sets.length > 1 ? 's' : ''}, ${n} items. Start with the pegs, then take the help away.</p>
         ${reciteLevelChips()}
-        <div class="btnrow" style="margin-top:10px"><button class="btn small" data-action="goto" data-to="#/recite">All chapters</button>
+        <div class="btnrow" style="margin-top:10px"><button class="btn small" data-action="goto" data-to="#/recite">${fromDue ? 'Due today' : 'All chapters'}</button>
           ${chNum != null && chapters[idx + 1] != null ? `<button class="btn small" data-action="goto" data-to="#/recite/ch-${chapters[idx + 1]}">Next: ch. ${chapters[idx + 1]} →</button>` : ''}</div>
       </section>
-      ${sets.map(reciteBox).join('')}`;
+      ${sets.map(reciteBox).join('')}
+      ${fromDue ? (() => { const nx = reciteDue().filter((s) => !sets.includes(s))[0]; return nx ? `<div class="btnrow"><button class="btn primary" data-action="goto" data-to="#/recite/${esc(nx.id)}?due">Next due: ${esc(nx.name)} →</button></div>` : `<p class="muted" style="text-align:center">That was the last list due today.</p>`; })() : ''}`;
   }
   return `
     <section class="card">
@@ -1809,11 +1848,14 @@ function viewRecite(arg) {
       <p>The final asks you to <b>list</b> every concept in a chapter. This drills exactly that: say (or type) the whole list from memory, then check what you left out.</p>
       <ol class="recite-how">
         <li><b>Pegs</b> first: each list has a one-line hook — the first word of each item. Say the hook, then turn each word back into its name.</li>
-        <li>Then <b>no help</b>: just the count. Recite until you get them all twice in a row.</li>
+        <li>Then <b>Picture</b>: walk through the list's scene and name what each object stands for.</li>
+        <li>Then <b>no help</b>: just the count. Only a perfect run with no help counts as known.</li>
         <li>Say <b>what it does</b> too, in a few words — that is what earns the points.</li>
+        <li>Come back daily: <b>Due today</b> keeps a list you missed until you get it right, then brings it back after 1, 2, 4, 7, then 14 days.</li>
       </ol>
       ${reciteLevelChips()}
     </section>
+    ${reciteDueCard()}
     ${chapters
       .map((n) => {
         const sets = DATA.sets.filter((s) => chapterOfSet(s) === n);
