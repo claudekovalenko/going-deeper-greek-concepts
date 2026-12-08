@@ -7,7 +7,7 @@
  * whole app at once and there is nothing to bundle.
  */
 
-const BUILD = 'v45 · 2026-12-07';
+const BUILD = 'v46 · 2026-12-08';
 
 // Chapters whose sets get the red flag on the cheat sheet. null means the
 // newest chapter — the one with the latest classDate — so a chapter added to
@@ -1578,6 +1578,23 @@ function thingTiles(cards, { named = true } = {}) {
 }
 
 /** One spot inside a stop: what it looks like, then what is in it. */
+/**
+ * The scene sentence with each thing's real name written next to its picture:
+ * "a pin 📍 [Place] for here". Things whose picture is not in the sentence are listed after it.
+ */
+function namedScene(scene, cards) {
+  let html = esc(scene);
+  const rest = [];
+  for (const c of cards) {
+    const pic = esc(c.pic || '');
+    const tag = `<b class="scene-name">${esc(c.short)}</b>`;
+    const at = pic ? html.indexOf(pic) : -1;
+    if (at < 0 || html.slice(at + pic.length).startsWith(' <b class="scene-name">')) { rest.push(`${pic} ${tag}`); continue; }
+    html = html.slice(0, at + pic.length) + ' ' + tag + html.slice(at + pic.length);
+  }
+  return html + (rest.length ? `<span class="scene-rest">${rest.join(' · ')}</span>` : '');
+}
+
 function sceneBlock(set, group, { named = true } = {}) {
   const cards = cardsOfGroup(group.id);
   if (!cards.length) return '';
@@ -1588,7 +1605,7 @@ function sceneBlock(set, group, { named = true } = {}) {
         <span class="scene-title">${esc(groupTitle(group))}</span>
         ${keyChip(group)}
       </div>
-      ${group.scene ? `<p class="scene-line">${esc(group.scene)}</p>` : ''}
+      ${group.scene ? `<p class="scene-line">${namedScene(group.scene, cards)}</p>` : ''}
       ${thingTiles(cards, { named })}
     </div>`;
 }
