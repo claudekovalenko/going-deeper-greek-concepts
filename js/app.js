@@ -7,7 +7,7 @@
  * whole app at once and there is nothing to bundle.
  */
 
-const BUILD = 'v46 · 2026-12-08';
+const BUILD = 'v47 · 2026-12-08';
 
 // Chapters whose sets get the red flag on the cheat sheet. null means the
 // newest chapter — the one with the latest classDate — so a chapter added to
@@ -448,6 +448,20 @@ function filterChips(base) {
  * peg and what the peg stands for. This is the thing you read on the bus — the
  * cards underneath are for when a peg does not hold.
  */
+/**
+ * A list's acronym: the first letters of the real names (ch. 7 on). The expansion
+ * shows each name with its first letter picked out, so the letter leads back to the name.
+ */
+function acronymBlock(set, { why = true } = {}) {
+  if (!set.acronym) return '';
+  const exp = esc(set.acronymExpand || '').replace(/(^|· |— |: |\. )(\p{L})/gu, '$1<b class="acro-l">$2</b>');
+  return `<div class="acro-box" style="--accent:${esc(set.color)}">
+      <div class="acro-say"><span class="acro-tag">Acronym</span>${esc(set.acronym)}</div>
+      <div class="acro-exp">${exp}</div>
+      ${why && set.acronymWhy ? `<div class="acro-why">${esc(set.acronymWhy)}</div>` : ''}
+    </div>`;
+}
+
 function cheatSheet() {
   // Count the pegs that actually get a row, not every group: a group whose only
   // card is a rule card renders nothing, and a count nobody can verify is worse
@@ -506,6 +520,7 @@ function cheatSheet() {
           (set) => `
         <div class="sheet-set ${flagged(set) ? 'flagged' : ''}">
           <div class="sheet-case">${dot(set.color)}${esc(set.name)}${chTag(set)}</div>
+          ${set.acronym ? `<div class="sheet-acro">🔤 <b>${esc(set.acronym)}</b></div>` : ''}
           ${set.groups
             .map((g) => {
               const members = DATA.cards
@@ -701,6 +716,7 @@ function viewMap() {
           <div class="hook-line">${esc(set.masterMnemonic)}</div>
           <div class="hook-why">${esc(set.masterMnemonicWhy)}</div>
         </div>
+        ${acronymBlock(set)}
         <p class="bigidea">${esc(set.bigIdea)}</p>
         ${acroTiles(set)}
         <div class="btnrow">
@@ -880,6 +896,7 @@ function viewLearn(arg) {
         <section class="card" style="--accent:${esc(set.color)}">
           <div class="set-head"><h2>${dot(set.color)}${esc(set.name)}</h2></div>
           <p class="set-sub">${esc(set.masterMnemonic)}</p>
+          ${acronymBlock(set, { why: false })}
           ${groups
             .map(
               (g) => `
@@ -1757,6 +1774,7 @@ const reciteNew = () => DATA.sets.filter((s) => reciteCards(s).length && !(state
 function hintFor(c, level, i) {
   if (level === 0) return `${i + 1}. ?`;
   if (level === 3) return `${esc(c.pic || '•')} ?`;
+  if (level === 4) return `${esc(c.short.replace(/\(.*?\)/g, '').trim()[0] || '')}…`;
   if (level === 1) return `${esc(c.tile)}`;
   return `${esc(c.tile)} — ${esc(c.short.replace(/\(.*?\)/g, '').trim()[0] || '')}…`;
 }
@@ -1774,7 +1792,8 @@ function reciteBox(set) {
     <div class="set-head"><h2>${dot(set.color)}${esc(set.name)}</h2>
       <span class="muted" style="font-size:12px">${cards.length} to list${best ? ` · best ${best.best}/${best.of}` : ''}</span></div>
     <p class="set-sub">${groups.map((x) => `${esc(x.g.name || 'Other')} (${x.cs.length})`).join(' · ')}</p>
-    ${level === 3 ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">${esc(set.place || '')} ${esc(set.placeName || '')}</div><div class="hook-why">${esc(set.scene || '')}</div></div>`
+    ${level === 4 ? (set.acronym ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">🔤 ${esc(set.acronym)}</div></div>` : `<p class="muted" style="font-size:13px">No acronym for this list — first letters below.</p>`)
+      : level === 3 ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">${esc(set.place || '')} ${esc(set.placeName || '')}</div><div class="hook-why">${esc(set.scene || '')}</div></div>`
       : level ? `<div class="hook" style="border-left-color:${esc(set.color)}"><div class="hook-line">${esc(set.masterMnemonic)}</div></div>` : ''}
     <div class="chips" style="margin-top:10px">
       <button class="chip ${run.mode === 'tap' ? 'on' : ''}" data-action="recite-mode" data-set="${esc(set.id)}" data-mode="tap">Say it, then tap</button>
@@ -1820,7 +1839,7 @@ function reciteBox(set) {
 function reciteLevelChips() {
   const level = state.reciteLevel ?? 1;
   // Ordered from most help to none: fade the help as you go.
-  return `<div class="chips">${[[2, 'Pegs + first letter'], [1, 'Pegs'], [3, 'Picture'], [0, 'No help']]
+  return `<div class="chips">${[[2, 'Pegs + first letter'], [1, 'Pegs'], [4, 'Acronym'], [3, 'Picture'], [0, 'No help']]
     .map(([i, t]) => `<button class="chip ${level === i ? 'on' : ''}" data-action="recite-level" data-level="${i}">${t}</button>`)
     .join('')}</div>`;
 }

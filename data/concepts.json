@@ -543,7 +543,10 @@
           "spot": "🔍",
           "scene": "Under the loupe 🔍 on the back bench, a strip of negatives cut into slots 🎞️, and a rack of the same three shots printed five ways 🗂️ — one per mood."
         }
-      ]
+      ],
+      "acronym": "SIP",
+      "acronymExpand": "Stative · Imperfective · Perfective",
+      "acronymWhy": "Take a SIP: aspect is how the writer views the action."
     },
     {
       "id": "telic",
@@ -588,7 +591,10 @@
           "spot": "🎯",
           "scene": "The judges' table 🎯, with a scorecard: runners in their usual lane get no mark; a runner in the other lane gets circled."
         }
-      ]
+      ],
+      "acronym": "PP · SA",
+      "acronymExpand": "Telic: Performance · Punctual — Atelic: Stative · Activity",
+      "acronymWhy": "Telic has the two P’s; atelic is S-A."
     },
     {
       "id": "imperatives",
@@ -633,7 +639,10 @@
           "spot": "🗺️",
           "scene": "The posting map 🗺️: the chapel 🙏 and the storyteller's tent both flagged aorist, the post office ✉️ flagged present — with one envelope from Peter stamped the other way."
         }
-      ]
+      ],
+      "acronym": "LGC — “Let’s Go, Class”",
+      "acronymExpand": "Lexical · Grammatical · Contextual",
+      "acronymWhy": "Each has two: Lexical = Determination · Influence; Grammatical = Specific occasion · General; Contextual = Prayer & narrative · Epistles."
     },
     {
       "id": "present",
@@ -669,7 +678,10 @@
           "spot": "🎬",
           "scene": "The back wall 🎬: a gavel 🔨 that appeals by being struck, an archive clip 🎞️ played as live, a half-built bridge 🚧, a forecast 🌅 for the third day, and an invoice stamped paid 🧾."
         }
-      ]
+      ],
+      "acronym": "PDIG — IHTFP: “Pretty Dogs Itch Greatly — I Hate That Flea Powder”",
+      "acronymExpand": "Progressive · Durative · Iterative · Gnomic — Instantaneous · Historical · Tendential · Futuristic · Perfective",
+      "acronymWhy": "The dog’s itch is ongoing (the four “now” uses); the flea-powder half is the five borrowed uses."
     },
     {
       "id": "imperfect",
@@ -696,7 +708,10 @@
           "spot": "📼",
           "scene": "Four tapes 📼: coins clinking 🪙, first steps 🚶, loaves passed along 🍞, a wrecking ball that never landed 🏚️."
         }
-      ]
+      ],
+      "acronym": "TIPI",
+      "acronymExpand": "Tendential · Iterative · Progressive · Inceptive",
+      "acronymWhy": "Putting up a TIPI in the past: you tried, kept at it, were at it, began it."
     },
     {
       "id": "future",
@@ -723,7 +738,10 @@
           "spot": "🔭",
           "scene": "Round the telescope 🔭: a dove descending 🕊️, the tablet 📜, the chalked question ❓, the star chart ✨, and the clock ⏰ still going."
         }
-      ]
+      ],
+      "acronym": "PIDGP: “Pilots Insist: Don’t Go Past”",
+      "acronymExpand": "Predictive · Imperatival · Deliberative · Gnomic · Progressive",
+      "acronymWhy": "A pilot’s rule about the future."
     },
     {
       "id": "aorist",
@@ -759,7 +777,10 @@
           "spot": "🗓️",
           "scene": "Four frames with no date on them 🗓️: a stitched proverb 📜, a postcard 📮 that says 'I wrote' though the ink is still wet, a prophecy poster 🔭, and a front page 🚨 that went to press a minute ago."
         }
-      ]
+      ],
+      "acronym": "ICC · DEFG",
+      "acronymExpand": "Inceptive · Constative · Culminative — Dramatic · Epistolary · Futuristic · Gnomic",
+      "acronymWhy": "ICC: the event itself (start, whole, end). DEFG — the alphabet run — the aorists that are not about the past."
     },
     {
       "id": "perfect",
@@ -804,7 +825,10 @@
           "spot": "🪦",
           "scene": "The old plinths 🪦: one still showing what stood there then 🙏, one recording the march that had already gone into town 🚶, and one marking what everyone knew 💡."
         }
-      ]
+      ],
+      "acronym": "DIG PIC — pluperfect: PIC",
+      "acronymExpand": "Dramatic · Iterative · Gnomic — Present state · Intensive · Consummative. Pluperfect: Past state · Intensive · Consummative",
+      "acronymWhy": "A PIC of what you DUG: the perfect shows the result. The pluperfect is just the PIC, in the past."
     },
     {
       "id": "ptc-adjectival",
@@ -831,7 +855,10 @@
           "spot": "🏷️",
           "scene": "Two labels 🏷️: one stuck on a jar of seed 🫙 — the enemy who sowed it — and one pinned up alone with a crown on it 👑, the one who conquers."
         }
-      ]
+      ],
+      "acronym": "AS",
+      "acronymExpand": "Attributive · Substantival",
+      "acronymWhy": "Used AS an adjective: the two adjectival participles."
     },
     {
       "id": "ptc-adverbial",
@@ -876,7 +903,10 @@
           "spot": "🎯",
           "scene": "The last window 🎯: a dartboard for the aim, in order to, and a trophy 🏆 for what actually came of it, so that."
         }
-      ]
+      ],
+      "acronym": "MMT · CCC · PR: “M&M Time, 3 C’s, PR”",
+      "acronymExpand": "Means · Manner · Temporal — Cause · Condition · Concession — Purpose · Result",
+      "acronymWhy": "Same C’s and PR as the subordinating conjunctions in ch. 12."
     },
     {
       "id": "ptc-other",
@@ -912,7 +942,10 @@
           "spot": "🎶",
           "scene": "The back row 🎶: an echo 🔁 answering-said, a final chord 🎵 finished speaking, and a page of quoted lyrics 💬 that."
         }
-      ]
+      ],
+      "acronym": "ICAPIG: “I C A PIG”",
+      "acronymExpand": "Imperatival · Complementary · Attendant · Pleonastic · Indirect discourse · Genitive absolute",
+      "acronymWhy": "“I see a pig” — six letters, six participles."
     },
     {
       "id": "periphrastic",
@@ -948,7 +981,10 @@
           "spot": "🏁",
           "scene": "The back rider with feet up, the ride done 🏁: home now 🏠, home by then 🕰️, home by the time you get there 📅."
         }
-      ]
+      ],
+      "acronym": "PIF · PPF",
+      "acronymExpand": "Present · Imperfect · Future — Perfect · Pluperfect · Future perfect",
+      "acronymWhy": "εἰμί + participle in six tenses: three “doing”, three “done”."
     },
     {
       "id": "pronoun",
@@ -984,7 +1020,10 @@
           "spot": "🪞",
           "scene": "The understudy αὐτός has two side jobs 🪞: standing outside the doorway shouting “the Lord HIMSELF!”, and standing inside it holding up two identical masks — “the SAME”."
         }
-      ]
+      ],
+      "acronym": "PD + RRR + IIII: “the PD with 3 R’s and 4 I’s”",
+      "acronymExpand": "Personal · Demonstrative — Relative · Reflexive · Reciprocal — Interrogative · Indefinite · Intensive · Identical",
+      "acronymWhy": "The police department (PD) has 3 R’s and 4 I’s. The last two I’s are αὐτός’s extra jobs."
     },
     {
       "id": "preposition",
@@ -1039,7 +1078,10 @@
           "spot": "3️⃣",
           "scene": "Three at the end of the bridge 3️⃣, every one with a π in it, every one taking genitive, dative and accusative."
         }
-      ]
+      ],
+      "acronym": "AAS: “2 A’s and an S”",
+      "acronymExpand": "Adverbial · Adjectival · Substantival",
+      "acronymWhy": "What a prepositional phrase does: like an adverb, like an adjective, or like a noun."
     },
     {
       "id": "conjunction",
@@ -1075,7 +1117,10 @@
           "spot": "🔀",
           "scene": "Nine branch lines 🔀: a target 🎯 in order that, a crash 💥 so that, a root 🌱 because, twins 👯 as, a fork 🚦 if, a shrug 🤷 even if, a speech bubble 💬 that, a clock ⏰ when, a pin 📍 where."
         }
-      ]
+      ],
+      "acronym": "CIDEA — PR + CCCC + DTL: “See the IDEA — PR, 4 C’s, Don’t Tell Lies”",
+      "acronymExpand": "Copulative · Inferential · Disjunctive · Explanatory · Adversative — Purpose · Result — Causal · Comparative · Conditional · Concessive — Declarative · Temporal · Local",
+      "acronymWhy": "“See the IDEA” is the 5 coordinating. The 9 subordinating: PR and the C’s (like the adverbial participle) plus Don’t Tell Lies."
     },
     {
       "id": "adverb",
@@ -1120,7 +1165,10 @@
           "spot": "🎩",
           "scene": "Two borrowed hats 🎩 on the peg: an article turns ἐκτός “outside” into a thing, the outside 📦, and tucks νῦν “now” between article and noun, where only an adjective ever sits 🏷️."
         }
-      ]
+      ],
+      "acronym": "TDMP: “Tiny Dogs Make Puddles”",
+      "acronymExpand": "Time · Degree · Manner · Place",
+      "acronymWhy": "Also: an adverb modifies a Verb, Adjective or Adverb, and can stand in as a Noun or Adjective."
     },
     {
       "id": "particle",
@@ -1156,7 +1204,10 @@
           "spot": "🔔",
           "scene": "The crier has two shouts 🔔: “Yes! Amen!” 🙌 to turn the volume up, and “Look! Woe! O!” 👀 to make the crowd turn round."
         }
-      ]
+      ],
+      "acronym": "MANIC",
+      "acronymExpand": "Mood · Attention · Negation · Intensification · Connection",
+      "acronymWhy": "The MANIC particles."
     }
   ],
   "cards": [
